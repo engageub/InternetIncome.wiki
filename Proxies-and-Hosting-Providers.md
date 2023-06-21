@@ -17,3 +17,4 @@
 | [Digital Ocean](https://m.do.co/c/2f5cd29128a9)  |  $200 for 60 days |
 | [Vultr](https://www.vultr.com/?ref=9486821-8H)  |  $100 Free credit |
 | [Linode](https://www.linode.com/lp/free-credit-100/ )  |  $100 Free credit|
+| [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
