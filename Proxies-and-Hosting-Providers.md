@@ -1,5 +1,7 @@
 # List of Providers
 
+Sign up using the links below to get discounted prices or offers.
+
 ## Proxy Providers
 
 | Name/Link | Residential/ISP | Datacenter |
