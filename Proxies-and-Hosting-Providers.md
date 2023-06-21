@@ -1,0 +1,19 @@
+# List of Providers
+
+## Proxy Providers
+
+| Name/Link | Residential/ISP | Datacenter |
+|  :--- |  :---: |  :---: |
+| [Provider 1](https://www.webshare.io/?referral_code=k3294b4vc9ax)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 2](https://iproyal.com?r=57830)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 4](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 5](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
+
+
+## Hosting Providers
+| Name/Link | Offer |
+|  :--- |  :---: | 
+| [Digital Ocean](https://m.do.co/c/2f5cd29128a9)  |  $200 for 60 days |
+| [Vultr](https://www.vultr.com/?ref=9486821-8H)  |  $100 Free credit |
+| [Linode](https://www.linode.com/lp/free-credit-100/ )  |  $100 Free credit|
