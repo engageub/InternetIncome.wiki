@@ -20,4 +20,5 @@ Sign up using the links below to get discounted prices or offers.
 | [Digital Ocean](https://m.do.co/c/2f5cd29128a9)  |  $200 for 60 days |
 | [Vultr](https://www.vultr.com/?ref=9486821-8H)  |  $100 Free credit |
 | [Linode](https://www.linode.com/lp/free-credit-100/ )  |  $100 Free credit|
+| [Kamatera](https://go.cloudwm.com/visit/?bta=36299&brand=kamatera) |$100 Free credit for 30 days|
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
