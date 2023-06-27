@@ -22,3 +22,4 @@ Sign up using the links below to get discounted prices or offers.
 | [Linode](https://www.linode.com/lp/free-credit-100/ )  |  $100 Free credit|
 | [Kamatera](https://go.cloudwm.com/visit/?bta=36299&brand=kamatera) |$100 Free credit for 30 days|
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
+| [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
