@@ -4,6 +4,11 @@ Sign up using the links below to get discounted prices or offers.
 
 ## Proxy Providers
 
+Official support of proxies for these type of apps from [proxyfish](https://www.proxyfish.com/billing/aff.php?aff=449). Click the banner below to sign up. 
+
+[![Description of the image](https://i.ibb.co/TYd8fVy/image.png)](https://www.proxyfish.com/billing/aff.php?aff=449)
+
+
 | Name/Link | Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
 | [Provider 1](https://www.webshare.io/?referral_code=k3294b4vc9ax)  | :heavy_check_mark:	  | :heavy_check_mark: | 
