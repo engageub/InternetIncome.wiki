@@ -23,3 +23,12 @@ Sign up using the links below to get discounted prices or offers.
 | [Kamatera](https://go.cloudwm.com/visit/?bta=36299&brand=kamatera) |$100 Free credit for 30 days|
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
+
+
+Offcial support of proxies for these type of apps from proxyfsh. Click the banner below to sign up. 
+
+[![Alt text](https://www.proxyfish.com/ProxyFishSig.jpg)](https://www.proxyfish.com/billing/aff.php?aff=449)
+![Proxyfish](https://www.proxyfish.com/ProxyFishSig.jpg)
+<a href="https://www.proxyfish.com/billing/aff.php?aff=449">
+  <img src="https://www.proxyfish.com/ProxyFishSig.jpg"/>
+</a>
