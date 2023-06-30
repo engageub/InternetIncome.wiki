@@ -27,6 +27,8 @@ Sign up using the links below to get discounted prices or offers.
 
 Offcial support of proxies for these type of apps from proxyfsh. Click the banner below to sign up. 
 
+[![Description of the image](https://i.ibb.co/TYd8fVy/image.png)](https://www.proxyfish.com/billing/aff.php?aff=449)
+
 [Link](https://www.proxyfish.com/billing/aff.php?aff=449) and ![Image](https://i.ibb.co/TYd8fVy/image.png)
 
 <img src="https://i.ibb.co/TYd8fVy/image.png" width="300" height="100"/>
