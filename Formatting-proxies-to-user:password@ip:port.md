@@ -1,4 +1,4 @@
-The following are the accepted formats for Internet Income script. For any other format you will need to convert them to this format using the commands mentioned below. 
+The following are the accepted formats for [Internet Income](https://github.com/engageub/InternetIncome) script. For any other format you will need to convert them to this format using the commands mentioned below. 
 ```
 protocol://user:password@ip:port
 protocol://ip:port
