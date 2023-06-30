@@ -6,11 +6,14 @@ protocol://ip:port
 # Adding prefix to each line if protocol does not exist
 
 If your provider did not provide protocol at the beginning of each proxy after downloading, use the following to add it.
-Change http in the following command to socks5 for socks5 proxies. 
-The command adds http:// at the beginning of each line in proxies.txt file. 
 
+* To add http:// prefix before each line run the following command
 ```
 sed -i 's/^/http:\/\//' proxies.txt
+```
+* To add socks5:// prefix before each line run the following command
+```
+sed -i 's/^/socks5:\/\//' proxies.txt
 ```
 
 # Run the following command to convert **protocol://user:password:ip:port** 
