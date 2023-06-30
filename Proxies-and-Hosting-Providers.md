@@ -24,8 +24,3 @@ Sign up using the links below to get discounted prices or offers.
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
 
-
-Official support of proxies for these type of apps from [proxyfsh](https://www.proxyfish.com/billing/aff.php?aff=449). Click the banner below to sign up. 
-
-[![Description of the image](https://i.ibb.co/TYd8fVy/image.png)](https://www.proxyfish.com/billing/aff.php?aff=449)
-
