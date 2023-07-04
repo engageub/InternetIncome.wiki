@@ -4,7 +4,7 @@ Sign up using the links below to get discounted prices or offers.
 
 ## Proxy Providers
 
-Official support of proxies for bandwidth sharing apps from [proxyfish](https://www.proxyfish.com/billing/aff.php?aff=449). Click the banner below to sign up. 
+Official support of proxies for bandwidth sharing apps from [proxyfish](https://www.proxyfish.com/billing/aff.php?aff=449). Click the image below to sign up. 
 
 [![Description of the image](https://i.ibb.co/TYd8fVy/image.png)](https://www.proxyfish.com/billing/aff.php?aff=449)
 
