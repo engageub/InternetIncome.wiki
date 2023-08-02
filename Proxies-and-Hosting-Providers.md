@@ -12,7 +12,7 @@ Official support of proxies for bandwidth sharing apps from [proxyfish](https://
 | Name/Link | Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
 | [Provider 1](https://www.proxyfish.com/billing/aff.php?aff=449)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 2](https://iproyal.com?r=57830)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 4](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 5](https://billing.rayobyte.com/hosting/aff.php?aff=2327)  | :heavy_check_mark:	  | :heavy_check_mark: | 
