@@ -17,7 +17,8 @@ Official support of proxies for bandwidth sharing apps from [proxyfish](https://
 | [Provider 4](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 5](https://billing.rayobyte.com/hosting/aff.php?aff=2327)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 6](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 7](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
+| [Provider 7](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 8](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
 
 
 ## Hosting Providers
