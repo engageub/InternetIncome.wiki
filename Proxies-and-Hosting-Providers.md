@@ -17,7 +17,8 @@ Sign up using the links below to get discounted prices or offers.
 
 
 ## Hosting Providers
-*  If you wish to run windows apps on linux vps, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
+* If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
+
 
 | Name/Link | Offer |
 |  :--- |  :---: | 
