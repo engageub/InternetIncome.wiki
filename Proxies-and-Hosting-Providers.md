@@ -14,7 +14,8 @@ Sign up using the links below to get discounted prices or offers.
 | [Provider 6](https://billing.rayobyte.com/hosting/aff.php?aff=2327)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 7](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 8](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 9](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
+| [Provider 9](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | 
+| [Provider 10](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
 
 
 ## Hosting Providers
