@@ -16,7 +16,7 @@ Sign up using the links below to get discounted prices or offers.
 | [Provider 8](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 9](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | 
 | [Provider 10](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
-
+| [Provider 11](https://zoogvpn.com/?a_aid=65f1beacbce78) (VPN Only) | :x:	  | :heavy_check_mark: |
 
 ## Hosting Providers
 * If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
