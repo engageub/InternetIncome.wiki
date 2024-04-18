@@ -1,4 +1,3 @@
-## 💰	Register with the following links:
 | | | |
 | :--- |  :--- | :--- |
 | 1. [EarnApp](https://t.co/k0w7jqLfxq) | 2. [PacketStream](https://t.co/FtklOxS7QN) | 3. [Honeygain](https://t.co/Xo1FwoUJx1)|  
