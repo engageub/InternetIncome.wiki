@@ -8,7 +8,7 @@
 | 16. [GagaNode](https://t.co/UO6hnDCv4M) | 17. [Spider Income](https://income.spider.dev/r/engagf7jws) (Windows) | 18. [Traffic Earn](https://trafficearn.com/r?r=Mzgy) (Windows) |
 | 19. [Salad](https://salad.com/) (Use code WM5ZHG for a 2x earning rate bonus!) (Windows) | 20. [CryptoProxy](https://cryptoproxy.page.link/3J4ASzZ2tf58M77dA) (Mobile device) | 21. [PacketShare](https://www.packetshare.io/?code=2B7D5FCA803BF802) (Not Supported) |
 | 22. [Speedshare](https://speedshare.app/?ref=engageub1)  | 23. [Meson Network](https://dashboard.meson.network/register) (Available in [test](https://github.com/engageub/InternetIncome/tree/test) branch) | 24. [Cash Raven](https://cashraven.io/) (Mobile device) |
-| 25. [Spide Network](https://spide.network/register.html?ed98b1) (Not Supported) | 26. [Pi](https://minepi.com/engageub) (Docker available in Windows only and only 1 node per account) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
+| 25. [Spide Network](https://spide.network/register.html?ed98b1) | 26. [Pi](https://minepi.com/engageub) (Docker available in Windows only and only 1 node per account) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
 | 28. [Surfe](https://surfe.be/video/1631650)(Browser Extension) | 29. [Slice](https://addslice.com/?crew=S2FLb) (Browser Extension) | 30. [CloudCollab](https://cloudcollab.uk/) (Available in [test](https://github.com/engageub/InternetIncome/tree/test) branch)|
 | 31. [Grass](https://t.co/hpl30lW4cP) (Browser Extension) | 32. [Tartle](https://t.co/rxMOgO9y0h) (Profile Income)
 * Not Supported are the apps which are not available in docker environment, you may use them in windows.
