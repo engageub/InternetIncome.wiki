@@ -1,4 +1,4 @@
-Gaganode requires unique IP from each subnet to have IP coefficient of 1. When two IP address from same subnet are used, the IP coefficient is reduced.
+Gaganode requires unique IP from each subnet to have IP coefficient of 1. When two IP address from same subnet are used, the IP coefficient is reduced as mentioned in the following image.
 Sometimes the overall reward is reduced when IP coefficient is low.
 
 ![image](https://github.com/engageub/InternetIncome/assets/103608400/2a5ec032-2a2a-410e-a650-7cc9b9fb4c4b)
