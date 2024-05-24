@@ -1,5 +1,11 @@
 Gaganode requires unique IP from each subnet to have IP coefficient of 1. When two IP address from same subnet are used, the IP coefficient is reduced.
 Sometimes the overall reward is reduced when IP coefficient is low.
+
+![image](https://github.com/engageub/InternetIncome/assets/103608400/2a5ec032-2a2a-410e-a650-7cc9b9fb4c4b)
+
+
+
+
 In order to filter out the IPs from same subnet, the following script can be used.
 Just save this to .sh file and give permissions before running it.
 Input file is proxies.txt and output file after filtering the proxies is saved to filtered_proxies.txt.
