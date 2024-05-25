@@ -21,7 +21,7 @@ _Deletion and Update Delay_: If you have added two IP addresses from the same su
 _Impact of Shared Subnets_: If another user is using an IP address from the same subnet as yours, it can also impact your earnings.
 
 ## Automated Management
-_Script Functionality_: Our script automatically removes IP addresses from the same subnet within the account to increase the reward rate.
+_Script Functionality_: The following script removes IP addresses from the same subnet to increase the reward rate.
 By following these guidelines, you can ensure that your IP addresses contribute to maintaining the highest possible earnings.
 
 ## Filtering IPs from the Same Subnet
