@@ -1,26 +1,32 @@
 To ensure optimal earnings in Gaganode, it is essential to manage IP addresses effectively. Here are the key points to consider:
 
-## IP Coefficient Requirements
+# IP Coefficient Requirements
 
-_Unique IP Addresses_: Each IP address must be unique and from a different subnet to achieve an IP coefficient of 1.
+### Unique IP Addresses: 
+Each IP address must be unique and from a different subnet to achieve an IP coefficient of 1.
 
-_Impact of Same Subnet IPs_: Using two IP addresses from the same subnet reduces the IP coefficient. Refer to the attached image for details on how the coefficient is affected.
+### Impact of Same Subnet IPs: 
+Using two IP addresses from the same subnet reduces the IP coefficient. Refer to the attached image for details on how the coefficient is affected.
 
 ![image](https://github.com/engageub/InternetIncome/assets/103608400/2a5ec032-2a2a-410e-a650-7cc9b9fb4c4b)
 
 
-## Consequences of a Low IP Coefficient
+# Consequences of a Low IP Coefficient
 
-_Reduced Rewards_: A lower IP coefficient can lead to a decrease in overall rewards.
+### Reduced Rewards: 
+A lower IP coefficient can lead to a decrease in overall rewards.
 
-## Best Practices for Consistent Earnings
-_Ensure IP Coefficient of 1_: Verify that each IP address has an IP coefficient of 1 to maintain consistent earnings.
+# Best Practices for Consistent Earnings
+### Ensure IP Coefficient of 1:
+Verify that each IP address has an IP coefficient of 1 to maintain consistent earnings.
 
-_Deletion and Update Delay_: If you have added two IP addresses from the same subnet and then delete one, it can take up to 24 hours for the new IP coefficient to be updated.
+### Deletion and Update Delay:
+If you have added two IP addresses from the same subnet and then delete one, it can take up to 24 hours for the new IP coefficient to be updated.
 
-_Impact of Shared Subnets_: If another user is using an IP address from the same subnet as yours, it can also impact your earnings.
+### Impact of Shared Subnets:
+If another user is using an IP address from the same subnet as yours, it can also impact your earnings.
 
-## Filtering IPs from the Same Subnet
+# Filtering IPs from the Same Subnet
 The following script removes IP addresses from the same subnet to increase the reward rate.
 By following these guidelines, you can ensure that your IP addresses contribute to maintaining the highest possible earnings.
 Just save this to .sh file and give permissions before running it.
