@@ -1,5 +1,3 @@
-# Maintaining Optimal IP Coefficient for Consistent Earnings
-
 To ensure optimal earnings in Gaganode, it is essential to manage IP addresses effectively. Here are the key points to consider:
 
 ## IP Coefficient Requirements
