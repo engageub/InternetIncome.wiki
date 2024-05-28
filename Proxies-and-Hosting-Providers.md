@@ -32,3 +32,28 @@ Sign up using the links below to get discounted prices or offers.
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
 
+## VPN Providers
+| Name/Link|
+|  :--- | 
+| [airvpn](https://airvpn.org/?referred_by=702912)|
+| [cyberghost](https://www.cyberghostvpn.com/) |
+| [expressvpn](https://www.expressvpn.com/) |
+| [fastestvpn](https://fststvpn.com/665637db79dd8) |
+| [hidemyass](https://www.hidemyass.com/en-in/index) |
+| [ipvanish](https://www.ipvanish.com/) |
+| [ivpn](https://www.ivpn.net/) |
+| [mullvad](https://mullvad.net/)|
+| [nordvpn](https://nordvpn.com/) |
+| [perfect-privacy](https://board.perfect-privacy.com/tickets/43842/)|
+| [privado](https://privadovpn.com/)|
+| [private-internet-access](https://www.privateinternetaccess.com/)|
+| [privatevpn](https://privatevpn.com/)|
+| [protonvpn](https://protonvpn.com/)|
+| [purevpn](https://www.purevpn.com/)|
+| [slickvpn](https://www.slickvpn.com/)|
+| [surfshark](https://surfshark.com/) |
+| [torguard](https://torguard.net/) |
+| [vpn-secure](https://www.vpnsecure.me/) |
+| [vpn-unlimited](https://www.vpnunlimited.com/) |
+| [vyprvpn](https://www.vyprvpn.com/) |
+| [windscribe](https://windscribe.com/yo/6jtd81vq) |
