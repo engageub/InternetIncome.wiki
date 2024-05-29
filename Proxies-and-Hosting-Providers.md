@@ -51,9 +51,9 @@ The following table update is in progress. It will be updated whether they suppo
 | [privatevpn](https://privatevpn.com/)|:x:	  | :heavy_check_mark: |
 | [protonvpn](https://protonvpn.com/)|:x:	  | :heavy_check_mark: |
 | [purevpn](https://billing.purevpn.com/aff.php?aff=49385282)|:x:	  | :heavy_check_mark: |
-| [slickvpn](https://www.slickvpn.com/)|
+| [slickvpn](https://www.slickvpn.com/)|:x:	  | :heavy_check_mark: |
 | [surfshark](https://surfshark.com/) |:x:	  | :heavy_check_mark: |
-| [torguard](https://torguard.net/) |
+| [torguard](https://torguard.net/) |:heavy_check_mark: |:heavy_check_mark: |
 | [vpn-secure](https://www.vpnsecure.me/) |
 | [vpn-unlimited](https://www.vpnunlimited.com/) |
 | [vyprvpn](https://www.vyprvpn.com/) |
