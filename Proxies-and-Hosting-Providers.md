@@ -34,9 +34,9 @@ Sign up using the links below to get discounted prices or offers.
 
 ## VPN Providers
 The following table update is in progress. It will be updated whether they support residential or datacenter. 
-| Name/Link|
-|  :--- | 
-| [airvpn](https://airvpn.org/?referred_by=702912)|
+| Name/Link| Residential/ISP | Datacenter |
+|  :--- |  :---: |  :---: |
+| [airvpn](https://airvpn.org/?referred_by=702912)|:x:	  | :heavy_check_mark: |
 | [cyberghost](https://www.cyberghostvpn.com/) |
 | [expressvpn](https://www.expressvpn.com/) |
 | [fastestvpn](https://fststvpn.com/665637db79dd8) |
