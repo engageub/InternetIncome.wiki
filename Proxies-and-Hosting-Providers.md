@@ -37,8 +37,8 @@ The following table update is in progress. It will be updated whether they suppo
 | Name/Link| Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
 | [airvpn](https://airvpn.org/?referred_by=702912)|:x:	  | :heavy_check_mark: |
-| [cyberghost](https://www.cyberghostvpn.com/) |
-| [expressvpn](https://www.expressvpn.com/) |
+| [cyberghost](https://www.cyberghostvpn.com/) |:x:	  | :heavy_check_mark: |
+| [expressvpn](https://www.expressvpn.com/) |:x:	  | :heavy_check_mark: |
 | [fastestvpn](https://fststvpn.com/665637db79dd8) |
 | [hidemyass](https://www.hidemyass.com/en-in/index) |
 | [ipvanish](https://www.ipvanish.com/) |
