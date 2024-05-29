@@ -54,7 +54,7 @@ The following table update is in progress. It will be updated whether they suppo
 | [slickvpn](https://www.slickvpn.com/)|:x:	  | :heavy_check_mark: |
 | [surfshark](https://surfshark.com/) |:x:	  | :heavy_check_mark: |
 | [torguard](https://torguard.net/) |:heavy_check_mark: |:heavy_check_mark: |
-| [vpn-secure](https://www.vpnsecure.me/) |
-| [vpn-unlimited](https://www.vpnunlimited.com/) |
-| [vyprvpn](https://www.vyprvpn.com/) |
-| [windscribe](https://windscribe.com/yo/6jtd81vq) |
+| [vpn-secure](https://www.vpnsecure.me/) |:x:	  | :heavy_check_mark: |
+| [vpn-unlimited](https://www.vpnunlimited.com/) |:x:	  | :heavy_check_mark: |
+| [vyprvpn](https://www.vyprvpn.com/) |:x:	  | :heavy_check_mark: |
+| [windscribe](https://windscribe.com/yo/6jtd81vq) |:heavy_check_mark: |:heavy_check_mark: |
