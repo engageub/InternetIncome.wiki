@@ -40,10 +40,10 @@ The following table update is in progress. It will be updated whether they suppo
 | [cyberghost](https://www.cyberghostvpn.com/) |:x:	  | :heavy_check_mark: |
 | [expressvpn](https://www.expressvpn.com/) |:x:	  | :heavy_check_mark: |
 | [fastestvpn](https://fststvpn.com/665637db79dd8) |:x:	  | :heavy_check_mark: |
-| [hidemyass](https://www.hidemyass.com/en-in/index) |
-| [ipvanish](https://www.ipvanish.com/) |
-| [ivpn](https://www.ivpn.net/) |
-| [mullvad](https://mullvad.net/)|
+| [hidemyass](https://www.hidemyass.com/en-in/index) |:x:	  | :heavy_check_mark: |
+| [ipvanish](https://www.ipvanish.com/) |:x:	  | :heavy_check_mark: |
+| [ivpn](https://www.ivpn.net/) |:x:	  | :heavy_check_mark: |
+| [mullvad](https://mullvad.net/)|:x:	  | :heavy_check_mark: |
 | [nordvpn](https://nordvpn.com/) |
 | [perfect-privacy](https://board.perfect-privacy.com/tickets/43842/)|
 | [privado](https://privadovpn.com/#a_aid=65551251621)|
