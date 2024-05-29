@@ -49,7 +49,7 @@ Sign up using the links below to get discounted prices or offers.
 | [private-internet-access](https://www.privateinternetaccess.com/)|
 | [privatevpn](https://privatevpn.com/)|
 | [protonvpn](https://protonvpn.com/)|
-| [purevpn](https://www.purevpn.com/)|
+| [purevpn](https://billing.purevpn.com/aff.php?aff=49385282)|
 | [slickvpn](https://www.slickvpn.com/)|
 | [surfshark](https://surfshark.com/) |
 | [torguard](https://torguard.net/) |
