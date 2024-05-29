@@ -44,8 +44,8 @@ The following table update is in progress. It will be updated whether they suppo
 | [ipvanish](https://www.ipvanish.com/) |:x:	  | :heavy_check_mark: |
 | [ivpn](https://www.ivpn.net/) |:x:	  | :heavy_check_mark: |
 | [mullvad](https://mullvad.net/)|:x:	  | :heavy_check_mark: |
-| [nordvpn](https://nordvpn.com/) |
-| [perfect-privacy](https://board.perfect-privacy.com/tickets/43842/)|
+| [nordvpn](https://nordvpn.com/) |:x:	  | :heavy_check_mark: |
+| [perfect-privacy](https://board.perfect-privacy.com/tickets/43842/)|:x:	  | :heavy_check_mark: |
 | [privado](https://privadovpn.com/#a_aid=65551251621)|
 | [private-internet-access](https://www.privateinternetaccess.com/)|
 | [privatevpn](https://privatevpn.com/)|
