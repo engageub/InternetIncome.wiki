@@ -33,6 +33,7 @@ Sign up using the links below to get discounted prices or offers.
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
 
 ## VPN Providers
+The following table update is in progress. It will be updated whether they support residential or datacenter. 
 | Name/Link|
 |  :--- | 
 | [airvpn](https://airvpn.org/?referred_by=702912)|
