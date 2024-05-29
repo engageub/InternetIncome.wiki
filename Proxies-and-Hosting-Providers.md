@@ -33,6 +33,8 @@ Sign up using the links below to get discounted prices or offers.
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
 
 ## VPN Providers
+* Very few VPN providers support residential. If the below table has to be updated, please raise an issue or open a discussion. 
+
 | Name/Link| Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
 | [airvpn](https://airvpn.org/?referred_by=702912)|:x:	  | :heavy_check_mark: |
@@ -57,5 +59,3 @@ Sign up using the links below to get discounted prices or offers.
 | [vpn-unlimited](https://www.vpnunlimited.com/) |:x:	  | :heavy_check_mark: |
 | [vyprvpn](https://www.vyprvpn.com/) |:x:	  | :heavy_check_mark: |
 | [windscribe](https://windscribe.com/yo/6jtd81vq) |:heavy_check_mark: |:heavy_check_mark: |
-
-Note: Very few VPN providers support residential. If the above table has to be updated, please raise an issue or open a discussion. 
