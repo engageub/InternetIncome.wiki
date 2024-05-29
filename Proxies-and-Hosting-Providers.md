@@ -46,13 +46,13 @@ The following table update is in progress. It will be updated whether they suppo
 | [mullvad](https://mullvad.net/)|:x:	  | :heavy_check_mark: |
 | [nordvpn](https://nordvpn.com/) |:x:	  | :heavy_check_mark: |
 | [perfect-privacy](https://board.perfect-privacy.com/tickets/43842/)|:x:	  | :heavy_check_mark: |
-| [privado](https://privadovpn.com/#a_aid=65551251621)|
-| [private-internet-access](https://www.privateinternetaccess.com/)|
-| [privatevpn](https://privatevpn.com/)|
-| [protonvpn](https://protonvpn.com/)|
-| [purevpn](https://billing.purevpn.com/aff.php?aff=49385282)|
+| [privado](https://privadovpn.com/#a_aid=65551251621)|:x:	  | :heavy_check_mark: |
+| [private-internet-access](https://www.privateinternetaccess.com/)|:x:	  | :heavy_check_mark: |
+| [privatevpn](https://privatevpn.com/)|:x:	  | :heavy_check_mark: |
+| [protonvpn](https://protonvpn.com/)|:x:	  | :heavy_check_mark: |
+| [purevpn](https://billing.purevpn.com/aff.php?aff=49385282)|:x:	  | :heavy_check_mark: |
 | [slickvpn](https://www.slickvpn.com/)|
-| [surfshark](https://surfshark.com/) |
+| [surfshark](https://surfshark.com/) |:x:	  | :heavy_check_mark: |
 | [torguard](https://torguard.net/) |
 | [vpn-secure](https://www.vpnsecure.me/) |
 | [vpn-unlimited](https://www.vpnunlimited.com/) |
