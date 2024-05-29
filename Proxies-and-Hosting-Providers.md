@@ -45,7 +45,7 @@ Sign up using the links below to get discounted prices or offers.
 | [mullvad](https://mullvad.net/)|
 | [nordvpn](https://nordvpn.com/) |
 | [perfect-privacy](https://board.perfect-privacy.com/tickets/43842/)|
-| [privado](https://privadovpn.com/)|
+| [privado](https://privadovpn.com/#a_aid=65551251621)|
 | [private-internet-access](https://www.privateinternetaccess.com/)|
 | [privatevpn](https://privatevpn.com/)|
 | [protonvpn](https://protonvpn.com/)|
