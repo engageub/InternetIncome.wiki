@@ -41,7 +41,6 @@ Sign up using the links below to get discounted prices or offers.
 | [cyberghost](https://www.cyberghostvpn.com/) |:x:	  | :heavy_check_mark: |
 | [expressvpn](https://www.expressvpn.com/) |:x:	  | :heavy_check_mark: |
 | [fastestvpn](https://fststvpn.com/665637db79dd8) |:x:	  | :heavy_check_mark: |
-| [hidemyass](https://www.hidemyass.com/en-in/index) |:x:	  | :heavy_check_mark: |
 | [ipvanish](https://www.ipvanish.com/) |:x:	  | :heavy_check_mark: |
 | [ivpn](https://www.ivpn.net/) |:x:	  | :heavy_check_mark: |
 | [mullvad](https://mullvad.net/)|:x:	  | :heavy_check_mark: |
