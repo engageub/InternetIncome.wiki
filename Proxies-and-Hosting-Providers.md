@@ -8,11 +8,11 @@ Sign up using the links below to get discounted prices or offers.
 |  :--- |  :---: |  :---: |
 | [Provider 1](https://www.proxyfish.com/billing/aff.php?aff=449) (UDP Support)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 3](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 4](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: |
+| [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 5](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 6](https://billing.rayobyte.com/hosting/aff.php?aff=2327)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 7](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 7](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 8](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 9](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | 
 | [Provider 10](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
