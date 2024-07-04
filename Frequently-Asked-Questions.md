@@ -14,7 +14,7 @@ For any other proxy format, please [click here](https://github.com/engageub/Inte
 
 
 ### 🤔	Can I use without proxies❓		
-**Yes**:exclamation: You can use the script with a direct internet connection by setting the variable `USE_PROXIES` to `false` in properties.conf file. This is the default configuration when you download the script from the [main](https://github.com/engageub/InternetIncome/tree/test) branch. 
+**Yes**:exclamation: You can use the script with a direct internet connection by setting the variable `USE_PROXIES` to `false` in properties.conf file. This is the default configuration when you download the script from the [main](https://github.com/engageub/InternetIncome/tree/main) branch. 
 ### 🤔 How to use multiple accounts❓		
 For multiple users to use the same host, simply create different folders, download the script in each folder, and set the configuration. It is recommended not to create multiple accounts for yourself. 
 ### 🤔 How to auto-update containers❓
