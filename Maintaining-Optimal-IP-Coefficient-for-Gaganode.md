@@ -8,7 +8,7 @@ Each IP address must be unique and from a different subnet to achieve an IP coef
 ### Impact of Same Subnet IPs: 
 Using two IP addresses from the same subnet reduces the IP coefficient. Refer to the attached image for details on how the coefficient is affected.
 
-![image](https://github.com/engageub/InternetIncome/assets/103608400/2a5ec032-2a2a-410e-a650-7cc9b9fb4c4b)
+![image](https://i.ibb.co/dWYd33H/ipcoeff.png)
 
 
 # Consequences of a Low IP Coefficient
