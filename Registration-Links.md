@@ -8,7 +8,7 @@
 | 16. [GagaNode](https://t.co/UO6hnDCv4M) | 17. [Spider Income](https://income.spider.dev/r/engagf7jws) (Windows) | 18. [Traffic Earn](https://trafficearn.com/r?r=Mzgy) (Windows) |
 | 19. [Salad](https://salad.com/) (Use code WM5ZHG for a 2x earning rate bonus!) (Windows) | 20. [CryptoProxy](https://cryptoproxy.page.link/3J4ASzZ2tf58M77dA) (Mobile device) | 21. [PacketShare](https://www.packetshare.io/?code=2B7D5FCA803BF802) |
 | 22. [Speedshare](https://speedshare.app/?ref=engageub1)  | 23. [Meson Network](https://dashboard.meson.network/register) (Available in [test](https://github.com/engageub/InternetIncome/tree/test) branch) | 24. [Cash Raven](https://cashraven.io/) (Mobile device) |
-| 25. [Spide Network](https://spide.network/register.html?ed98b1) | 26. [Pi](https://minepi.com/engageub) (Docker available in Windows only and only 1 node per account) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
+| 25. [Spide Network](https://spide.network/register.html?ed98b1) | 26. [Pi](https://minepi.com/engageub) (Windows and Mac-OS) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
 | 28. [Surfe](https://surfe.be/video/1631650)(Browser Extension) | 29. [Slice](https://addslice.com/?crew=S2FLb) (Browser Extension) | 30. [BearShare](https://app.bearshare.app/register?ref=770048aacaab7ecf1ca1c97492de831d17a3ab559d4a1f8b735)|
 | 31. [Grass](https://t.co/hpl30lW4cP) (Browser Extension) | 32. [Nodepay](https://app.nodepay.ai/register?ref=jQKVeB8MZjYfTcq) (Browser Extension) | 33. [UpRock](https://link.uprock.com/i/319fdad8) (Mobile and MacOS) 
 | 34. [BlockMesh](https://app.blockmesh.xyz/register?invite_code=358cfb1f-8e08-4deb-a2a2-4797c6fff2db) (Browser Extension)|35. [Tartle](https://t.co/rxMOgO9y0h) (Profile Income)|
