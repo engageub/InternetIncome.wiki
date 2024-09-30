@@ -14,7 +14,7 @@ Sign up using the links below to get discounted prices or offers.
 | [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 5](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 6](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 8](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 9](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 10](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
