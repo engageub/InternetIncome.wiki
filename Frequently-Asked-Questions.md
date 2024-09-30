@@ -29,6 +29,9 @@ Please run the following command to delete all the running and stale containers 
 sudo docker container ls -a | awk '{print $1}' | xargs sudo docker rm -f
 sudo docker system prune -f -a
 ```
+### 🤔	Why is my IP address classified as non-residential by the application, despite it being a residential IP❓		
+Each application queries various services to determine whether an IP address is residential. However, these services may not always be aligned with the most current data. As a result, an IP address may occasionally be misclassified as non-residential.
+
 ### 🤔 Why are some of the containers for the same application offline❓
 If your proxies are working properly, ensure that your CPU usage remains below 80% and that you have enough available RAM. Otherwise, high CPU usage or insufficient RAM could cause the issue you are experiencing. In addition to this, the application website may also be throttling the requests either due to multiple authentication requests in a short period or the request may be timing out, etc. 
 Your DNS requests may also be throttled on the host. Set the value of `USE_DNS_OVER_HTTPS` to `true` in `properties.conf` to see if this resolves the issue. If you are using socks5 proxies that support DNS requests, set the value of `USE_SOCKS5_DNS` to `true`. To confirm if the issue is related to DNS queries, please run the following command to get the recent logs.
