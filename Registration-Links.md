@@ -10,7 +10,7 @@
 | 22. [Speedshare](https://speedshare.app/?ref=engageub1)  | 23. [Meson Network](https://dashboard.meson.network/register) (Available in [test](https://github.com/engageub/InternetIncome/tree/test) branch) | 24. [Cash Raven](https://cashraven.io/) (Mobile device) |
 | 25. [Spide Network](https://spide.network/register.html?ed98b1) | 26. [Pi](https://minepi.com/engageub) (Windows and Mac-OS) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
 | 28. [Surfe](https://surfe.be/video/1631650)(Browser Extension) | 29. [Slice](https://addslice.com/?crew=S2FLb) (Browser Extension) | 30. [BearShare](https://app.bearshare.app/register?ref=770048aacaab7ecf1ca1c97492de831d17a3ab559d4a1f8b735)|
-| 31. [Grass](https://t.co/hpl30lW4cP) (Browser Extension) | 32. [Nodepay](https://app.nodepay.ai/register?ref=jQKVeB8MZjYfTcq) (Browser Extension) | 33. [UpRock](https://link.uprock.com/i/319fdad8) (Mobile and MacOS) 
+| 31. [Grass](https://t.co/hpl30lW4cP) (Browser Extension) | 32. [Nodepay](https://app.nodepay.ai/register?ref=jQKVeB8MZjYfTcq) (Browser Extension) | 33. [UpRock](https://link.uprock.com/i/319fdad8)
 | 34. [BlockMesh](https://app.blockmesh.xyz/register?invite_code=358cfb1f-8e08-4deb-a2a2-4797c6fff2db) (Browser Extension)|35. [Gradient Network](https://app.gradient.network/signup?code=OKM7KM) (Browser Extension)  |36. [Tartle](https://t.co/rxMOgO9y0h) (Profile Income)|
 * Not Supported are the apps which are not available in docker environment, you may use them in windows.
 * [Adnade](https://t.co/KthcbzPa08) and [Ebesucher](https://www.ebesucher.com/?ref=engageub) use firefox browser inside the container, so they consume more resources compared to other containers.
