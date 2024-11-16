@@ -9,18 +9,19 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 | Name/Link | Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
-| [Provider 1](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 2](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: |
-| [Provider 3](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 4](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 5](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 6](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 7](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 8](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 9](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 10](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | 
-| [Provider 11](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
-| [Provider 12](https://zoogvpn.com/?a_aid=65f1beacbce78) (VPN Only) | :x:	  | :heavy_check_mark: |
+| [Provider 1](https://proxiware.com?ref=zjbjn2e)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: |
+| [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 5](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 6](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 8](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 9](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 10](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 11](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | 
+| [Provider 12](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
+| [Provider 13](https://zoogvpn.com/?a_aid=65f1beacbce78) (VPN Only) | :x:	  | :heavy_check_mark: |
 
 ## Hosting Providers
 * If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
