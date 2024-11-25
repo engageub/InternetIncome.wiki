@@ -9,7 +9,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 | Name/Link | Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
-| [Provider 1](https://proxiware.com?ref=zjbjn2e)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 1](https://t.co/2P8cJgwkDq)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: |
 | [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
