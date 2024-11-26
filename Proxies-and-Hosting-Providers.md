@@ -9,7 +9,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 | Name/Link | Residential/ISP | Datacenter |
 |  :--- |  :---: |  :---: |
-| [Provider 1](https://t.co/2P8cJgwkDq)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 1](https://t.co/MBW7AlhT1Z)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: |
 | [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
@@ -18,7 +18,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 8](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 9](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 10](https://t.co/3AW6r7gyBs) | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 10](https://t.co/ZE2OC5iHau) | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 11](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | 
 | [Provider 12](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: | 
 | [Provider 13](https://zoogvpn.com/?a_aid=65f1beacbce78) (VPN Only) | :x:	  | :heavy_check_mark: |
