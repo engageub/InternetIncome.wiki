@@ -9,8 +9,8 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 ### **Special Offer** on [Ashburn Proxies](https://ashburnproxies.com/)
 
-- Use code **InternetIncome** to get 50% off our Residential Plans.
-- Use code **InternetIncome10** to get 10% off our ISP Plans.
+- Use code **InternetIncome** to get 50% off on Residential Plans.
+- Use code **InternetIncome10** to get 10% off on ISP Plans.
 
 
 | Name/Link | Residential/ISP | Datacenter |
