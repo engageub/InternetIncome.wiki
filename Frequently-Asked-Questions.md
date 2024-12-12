@@ -55,7 +55,7 @@ It is crucial to understand that the Mysterium node operates differently from ot
 The data of your Mysterium keys is stored in the designated `mysterium-data` folder, located in the same directory as the script. It is crucial to note that the script does not remove or delete this folder, as it contains your private keys. Losing these keys would necessitate the payment for a new Mysterium node.
 Therefore, it is imperative to exercise caution and ensure the safety and security of the `mysterium-data` folder, as it contains sensitive and valuable information. By taking appropriate measures to preserve and back up this data, you can mitigate the risk of potential loss and subsequent financial implications.
 
-### 🤔 How to access 127.0.0.1 URLs for Ebesucher or Mystnodes if GUI is not available in Linux ❓
+### 🤔 How to access 127.0.0.1 URLs if GUI is not available in Linux ❓
 If your VPS does not have port restrictions to access your VPS IP globally, you can access your localhost URLs by replacing them with your VPS IP address.
 For example, if your VPS IP address is 2.4.75.2 and you wish to access your localhost URL http://127.0.0.1:2000, then replace the IP with your VPS IP to access it elsewhere. The URL to access directly using VPS IP would be http://2.4.75.2:2000.
 
