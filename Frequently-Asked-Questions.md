@@ -63,7 +63,7 @@ If your VPS IP is not accessible globally, please run the following command to g
 ```
 ssh -R 80:127.0.0.1:2000 serveo.net
 ```
-An alternative to serveo.net is localhost.run, use this if serveo.net is busy.
+An alternative is localhost.run, use this if serveo.net is busy.
 ```
 ssh -R 80:127.0.0.1:2000 nokey@localhost.run
 ```
