@@ -63,6 +63,11 @@ If your VPS IP is not accessible globally, please run the following command to g
 ```
 ssh -R 80:127.0.0.1:2000 serveo.net
 ```
+An alternative to serveo.net is localhost.run, use this if serveo.net is busy.
+```
+ssh -R 80:127.0.0.1:2000 nokey@localhost.run
+```
+
 In the above command, 2000 represents the port number of your localhost or 127.0.0.1. For each browser instance, there is a separate port number. Please change the port number accordingly. You will receive a URL after running the above command which can be accessed globally. 
 
 ### 🤔 Where are Earnapp node URLs stored and how to restore them❓
