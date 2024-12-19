@@ -1,5 +1,6 @@
 * The following apps use browser extensions to generate rewards.
 * Please use [Test branch](https://github.com/engageub/InternetIncome/tree/test) with Custom Chrome Browser and install the following extensions in a single browser for each IP.
+* If you would like to use multiple browsers with different proxies, you can setup in one browser and then clone the custom data into other browsers.
 
 | | | |
 | :--- |  :--- | :--- |
