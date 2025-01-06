@@ -16,5 +16,4 @@
 | 40. [Pipe Network](https://pipecdn.app/signup?ref=ZW5nYWdlaG) (Browser Extension)| 41. [Browser Cash](https://app.browser.cash/install?ref=a19d11a39babbe5ddea9) (Browser Extension) | 42. [Titan Network](https://test1.titannet.io/intiveRegister?code=ILOgrq)|
 | 43. [Tartle](https://t.co/rxMOgO9y0h) (Profile Income)| | |
 * Not Supported are the apps which are not available in docker environment, you may use them in windows.
-* [Adnade](https://t.co/KthcbzPa08) and [Ebesucher](https://www.ebesucher.com/?ref=engageub) use firefox browser inside the container, so they consume more resources compared to other containers.
 * If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
