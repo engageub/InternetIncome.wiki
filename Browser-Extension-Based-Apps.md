@@ -10,4 +10,4 @@
 | 10. [Mesh Chain](https://app.meshchain.ai?ref=7EVY0AO1GZPW)  | 11. [AlphaOS](https://t.co/3Fv4pGd5xv) | 12. [Dawn](https://www.dawninternet.com/) (Use Refer code qkedt1tr ) |
 | 13. [Pipe Network](https://pipecdn.app/signup?ref=ZW5nYWdlaG) | 14. [Browser Cash](https://app.browser.cash/install?ref=a19d11a39babbe5ddea9) |15. [Open Loop](https://openloop.so/auth/register?ref=ol930df474) |
 | 16. [Get Grid](https://sso.getgrid.ai/registration?referral_code=2e8750e) | 17. [Kaisar Network](https://zero.kaisar.io/register?ref=MkvTPZ410) |18. [Aigaea](https://app.aigaea.net/register?ref=galYFvzSe9Tjwt) |
-| 19. [Alliance Games](https://app.alliancegames.xyz?referral=3LP7QQ) | 20. [Distribute AI](https://r.distribute.ai/77f43f144b6db128) | |
+| 19. [Alliance Games](https://app.alliancegames.xyz?referral=3LP7QQ) | 20. [Distribute AI](https://r.distribute.ai/77f43f144b6db128) | 21. [MyGate Network](https://app.mygate.network/login?code=2u5y7s) |
