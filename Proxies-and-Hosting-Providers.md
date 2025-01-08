@@ -18,10 +18,10 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [Provider 1](https://t.co/MBW7AlhT1Z)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 1.5 | $ 0.6 |
 | [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.7 | $ 1.39 |
 | [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3 | $ 2.25 |
-| [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 5](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 6](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | 
-| [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3.49 | $ 1.99 | 
+| [Provider 5](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.50 | $ 1.80 |
+| [Provider 6](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 5 | $ 3 |
+| [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:| :heavy_check_mark: | 
 | [Provider 8](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 9](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 10](https://t.co/ZE2OC5iHau) | :heavy_check_mark:	  | :heavy_check_mark: | 
