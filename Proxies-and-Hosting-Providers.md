@@ -13,9 +13,9 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 - Use code **InternetIncome10** to get 10% off on ISP Plans.
 
 
-| Name/Link | Residential/ISP | Datacenter |
-|  :--- |  :---: |  :---: |
-| [Provider 1](https://t.co/MBW7AlhT1Z)  | :heavy_check_mark:	  | :heavy_check_mark: | 
+| Name/Link | Residential/ISP | Datacenter | Static Residential Price/Month| Static DataCenter Price/Month|
+|  :--- |  :---: |  :---: | :---: | :---: |
+| [Provider 1](https://t.co/MBW7AlhT1Z)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 1.5 | $ 0.6 |
 | [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | 
 | [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: |
 | [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | 
