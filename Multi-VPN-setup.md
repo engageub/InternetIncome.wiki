@@ -1,4 +1,4 @@
-* To utilize multiple VPNs, you must use the [test branch](https://github.com/engageub/InternetIncome/tree/test) and enable VPNs by setting `USE_VPNS=true` in the `properties.conf` file.
+To utilize multiple VPNs, you must use the [test branch](https://github.com/engageub/InternetIncome/tree/test) and enable VPNs by setting `USE_VPNS=true` in the `properties.conf` file.
 
 ### Example format for `vpns.txt` file.
 
