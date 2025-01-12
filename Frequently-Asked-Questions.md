@@ -79,7 +79,8 @@ If you wish to use change proxies for already running containers due to bad prox
 sudo bash updateProxies.sh
 ```
 ### 🤔 How to use the app with multiple IP or VPN❓
-For advanced users who wish to use multiple IPs or multiple VPNs, please use the [test](https://github.com/engageub/InternetIncome/tree/test) branch. 
+For advanced users seeking to utilize multiple IPs or VPNs, please refer to the [test](https://github.com/engageub/InternetIncome/tree/test) branch.
+For detailed instructions on configuring VPNs, consult the [Multi VPN Setup](https://github.com/engageub/InternetIncome/wiki/Multi-VPN-setup) guide on the wiki.
 
 ### 🤔 How to run new apps with browser extensions❓
 To utilize applications that involve installing browser extensions, use the [test](https://github.com/engageub/InternetIncome/tree/test) branch and set the `CUSTOM_CHROME` property to `true` in the `properties.conf` file.
