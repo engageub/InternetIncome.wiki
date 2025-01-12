@@ -5,6 +5,7 @@ You have arrived at the official wiki page of [InternetIncome](https://github.co
 
 # Pages
 * [Registration Links](https://github.com/engageub/InternetIncome/wiki/Registration-Links)
+* [Browser Extension Based Apps](https://github.com/engageub/InternetIncome/wiki/Browser-Extension-Based-Apps)
 * [Frequently Asked Questions](https://github.com/engageub/InternetIncome/wiki/Frequently-Asked-Questions)
 * Setup and Configuration
   * [Multi Proxy Setup](https://github.com/engageub/InternetIncome/wiki/Multi-Proxy-Setup)
