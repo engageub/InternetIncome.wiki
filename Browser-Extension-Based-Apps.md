@@ -12,4 +12,4 @@
 | 16. [Get Grid](https://sso.getgrid.ai/registration?referral_code=2e8750e) | 17. [Kaisar Network](https://zero.kaisar.io/register?ref=MkvTPZ410) |18. [Aigaea](https://app.aigaea.net/register?ref=galYFvzSe9Tjwt) |
 | 19. [Alliance Games](https://app.alliancegames.xyz?referral=3LP7QQ) | 20. [Distribute AI](https://r.distribute.ai/77f43f144b6db128) | 21. [MyGate Network](https://app.mygate.network/login?code=2u5y7s) |
 | 22. [Depined](https://app.depined.org/dashboard) | 23. [Minionlab](https://app.minionlab.ai/?referralCode=RlRhsMww)| 24. [Toggle](https://toggle.pro/sign-up/f025188e-4160-4d59-902e-c23a497c4287)|
-| 25. [LayerEdge](https://dashboard.layeredge.io/) InviteCode: ex4Ko1oL | 26. [Earn Taker](https://earn.taker.xyz?start=TZ2J4) | |
+| 25. [LayerEdge](https://dashboard.layeredge.io/) InviteCode: ex4Ko1oL | 26. [Earn Taker](https://earn.taker.xyz?start=TZ2J4) | 27. [DeSpeed](https://app.despeed.net/register?ref=mKcmR7PU99w5) |
