@@ -15,18 +15,18 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 | Name/Link | Residential/ISP | Datacenter | Static Residential Price/Month| Static DataCenter Price/Month|
 |  :--- |  :---: |  :---: | :---: | :---: |
-| [Provider 1](https://t.co/MBW7AlhT1Z)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 1.5 | $ 0.6 |
-| [Provider 2](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.7 | $ 1.39 |
-| [Provider 3](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3 | $ 2.25 |
-| [Provider 4](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3.49 | $ 1.99 | 
-| [Provider 5](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.50 | $ 1.80 |
-| [Provider 6](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 5 | $ 3 |
-| [Provider 7](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:| :heavy_check_mark: | $5 | $ 2.5| 
-| [Provider 8](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.3 | $ 1.5 |
-| [Provider 9](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | $ 4 | $ 2 |
-| [Provider 10](https://t.co/ZE2OC5iHau) | :x:  | :heavy_check_mark: | :x: | $ 1.9 | 
-| [Provider 11](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | :x: | $ 0.09 |
-| [Provider 12](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: |  :x: | $ 2.49 |
+| [Proxiware](https://t.co/MBW7AlhT1Z)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 1.5 | $ 0.6 |
+| [IPRoyal](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.7 | $ 1.39 |
+| [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3 | $ 2.25 |
+| [Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3.49 | $ 1.99 | 
+| [Proxy Sale](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.50 | $ 1.80 |
+| [Private Proxy](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 5 | $ 3 |
+| [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:| :heavy_check_mark: | $5 | $ 2.5| 
+| [Proxy IPV4](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.3 | $ 1.5 |
+| [Proxy Socks5](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | $ 4 | $ 2 |
+| [ProxyScrape](https://t.co/ZE2OC5iHau) | :x:  | :heavy_check_mark: | :x: | $ 1.9 | 
+| [Proxy Elite](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | :x: | $ 0.09 |
+| [My Private Proxy](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: |  :x: | $ 2.49 |
 
 ## Hosting Providers
 * If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
