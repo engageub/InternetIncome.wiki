@@ -28,6 +28,8 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [Proxy Elite](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | :x: | $ 0.09 |
 | [My Private Proxy](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: |  :x: | $ 2.49 |
 
+* The prices mentioned above may change anytime. 
+
 ## Hosting Providers
 * If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
 
