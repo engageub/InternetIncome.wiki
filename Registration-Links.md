@@ -16,3 +16,7 @@
 | 40. [Pipe Network](https://pipecdn.app/signup?ref=ZW5nYWdlaG) (Browser Extension)| 41. [Browser Cash](https://app.browser.cash/install?ref=a19d11a39babbe5ddea9) (Browser Extension) | 42. [Titan Network](https://test1.titannet.io/intiveRegister?code=ILOgrq)|
 |43. [U2DPN](https://u2dpn.xyz/) (Mobile App)  |44. [Tartle](https://t.co/rxMOgO9y0h) (Profile Income)| | 
 * If you wish to run windows apps on linux OS (or) Mac OS (or) Chrome OS, please [Get Crossover](https://www.codeweavers.com/store?ad=1034). Single license can be used on multiple machines. 
+
+
+
+### <ins>[Click here to sign up Browser Extension Based Apps](https://github.com/engageub/InternetIncome/wiki/Browser-Extension-Based-Apps)</ins> 
