@@ -19,4 +19,4 @@
 
 
 
-### <ins>[Click here to sign up Browser Extension Based Apps](https://github.com/engageub/InternetIncome/wiki/Browser-Extension-Based-Apps)</ins> 
+### <ins>[Click Here To Sign Up Browser Extension Based Apps](https://github.com/engageub/InternetIncome/wiki/Browser-Extension-Based-Apps)</ins> 
