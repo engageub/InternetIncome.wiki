@@ -43,6 +43,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [Kamatera](https://go.cloudwm.com/visit/?bta=36299&brand=kamatera) |$100 Free credit for 30 days|
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 4 hours|
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
+| [ZapHosting](https://zap-hosting.com/a/6d412781499087c79c66c7dc78f10077fbf43a0d)| Life Time VPS (CouponCode: `engageub-a-1273`) |
 
 ## VPN Providers
 * Very few VPN providers support residential. If the below table has to be updated, please raise an issue or open a discussion. 
