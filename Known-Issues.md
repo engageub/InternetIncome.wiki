@@ -1,0 +1,2 @@
+1. [Container does not start when `/` is given in the password](https://github.com/engageub/InternetIncome/issues/221)
+2. [Earnapp goes offline after sometime](https://github.com/engageub/InternetIncome/discussions/223)
