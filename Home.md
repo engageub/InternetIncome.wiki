@@ -14,6 +14,7 @@ You have arrived at the official wiki page of [InternetIncome](https://github.co
   * [Formatting proxies to user:password@ip:port](https://github.com/engageub/InternetIncome/wiki/Formatting-proxies-to-user:password@ip:port)
 * [Comparison of different apps based on proxy type](https://github.com/engageub/InternetIncome/wiki/Comparison-of-different-apps-based-on-proxy-type)
 * [Proxies and Hosting Providers](https://github.com/engageub/InternetIncome/wiki/Proxies-and-Hosting-Providers)
+* [Known Issues](https://github.com/engageub/InternetIncome/wiki/Known-Issues)
 * [NP_COOKIE for nodepay app](https://github.com/engageub/InternetIncome/wiki/NP_COOKIE-for-nodepay-app)
 * [Maintaining Optimal IP Coefficient for Gaganode](https://github.com/engageub/InternetIncome/wiki/Maintaining-Optimal-IP-Coefficient-for-Gaganode)
 
