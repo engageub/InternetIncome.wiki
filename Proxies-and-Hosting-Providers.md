@@ -1,6 +1,6 @@
 # List of Providers
 
-**Note:** [Bytelixir](https://t.co/MNaVYiALR5), [BearShare](https://app.bearshare.app/register?ref=770048aacaab7ecf1ca1c97492de831d17a3ab559d4a1f8b735) and [Peer2Profit](https://t.me/peer2profit_app_bot?start=163956712261b9cf129932a)  support proxies in dashboard. You can add your proxies directly in website dashboard instead of running applications. 
+**Note:** [Bytelixir](https://t.co/MNaVYiALR5) and [Peer2Profit](https://t.me/peer2profit_app_bot?start=163956712261b9cf129932a)  support proxies in dashboard. You can add your proxies directly in website dashboard instead of running applications. 
 
 Sign up using the links below to get discounted prices or offers.
 Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies. 
