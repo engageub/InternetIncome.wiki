@@ -5,7 +5,7 @@
 | 7. [Repocket](https://link.repocket.co/pV1G)  | 8. [Traffmonetizer](https://traffmonetizer.com/?aff=4211)  | 9. [ProxyLite](https://proxylite.ru/?r=AXLDPNX5)  |
 | 10. [BitPing](https://app.bitping.com/?r=drPpp600) | 11. [Ebesucher](https://www.ebesucher.com/?ref=engageub) (Private autosurf with cookies accepted) |12. [Mysterium](https://mystnodes.co/?referral_code=xejcELAJ368e6PYnB30VHAnNKn30Aa6wKygVZdam)  |
 | 13. [Adnade](https://t.co/KthcbzPa08) (Private autosurf) | 14. [EarnFM](https://t.co/SX6ggtooDW)  | 15. [Bytelixir](https://t.co/MNaVYiALR5) (Windows & Android) |
-| 16. [GagaNode](https://t.co/UO6hnDCv4M) | 17. [Spider Income](https://income.spider.dev/r/engagf7jws) (Windows) | 18. [Wipter](https://wipter.com/register?via=CE5979A505) (Windows & MacOs) |
+| 16. [GagaNode](https://t.co/UO6hnDCv4M) | 17. [Spider Income](https://income.spider.dev/r/engagf7jws) (Windows) | 18. [Wipter](https://wipter.com/register?via=CE5979A505) |
 | 19. [Salad](https://salad.com/) (Use code WM5ZHG for a 2x earning rate bonus!) (Windows) | 20. [CryptoProxy](https://cryptoproxy.page.link/3J4ASzZ2tf58M77dA) (Mobile device) | 21. [PacketShare](https://www.packetshare.io/?code=2B7D5FCA803BF802) |
 | 22. [ByteBenifit](https://bytebenefit.io/invited?ref=nD8Rtx)  | 23. [Meson Network](https://dashboard.meson.network/register) (Available in [test](https://github.com/engageub/InternetIncome/tree/test) branch) | 24. [Cash Raven](https://cashraven.io/) (Mobile device) |
 | 25. [Spide Network](https://spide.network/register.html?ed98b1) | 26. [Pi](https://minepi.com/engageub) (Windows and Mac-OS) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
