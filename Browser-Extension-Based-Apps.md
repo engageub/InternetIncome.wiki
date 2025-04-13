@@ -14,4 +14,4 @@
 | 22. [Depined](https://app.depined.org/dashboard) | 23. [Minionlab](https://app.minionlab.ai/?referralCode=RlRhsMww)| 24. [Toggle](https://toggle.pro/sign-up/f025188e-4160-4d59-902e-c23a497c4287)|
 | 25. [LayerEdge](https://dashboard.layeredge.io/) InviteCode: `ex4Ko1oL` | 26. [Earn Taker](https://earn.taker.xyz?start=TZ2J4) | 27. [DeSpeed](https://app.despeed.net/register?ref=mKcmR7PU99w5) |
 | 28. [Naoris](https://naorisprotocol.network/) InviteCode: `mOF13FSa6ay8Q2Lf` | 29. [Sparkchain AI](https://sparkchain.ai/register/?r=46785443) | 30. [3DOS](https://t.co/s60fsnmXJk)
-| 31. [Nodego](https://app.nodego.ai/r/NODE3B411A0EB454) | 32. [OptimAI](https://node.optimai.network/register?ref=27871916)|
+| 31. [Nodego](https://app.nodego.ai/r/NODE3B411A0EB454) | 32. [OptimAI](https://node.optimai.network/register?ref=27871916)| 33. [Flow3](https://app.flow3.tech/sign-up?ref=7pgpXJRace)|
