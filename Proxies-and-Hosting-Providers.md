@@ -23,7 +23,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [Private Proxy](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 5 | $ 3 |
 | [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:| :heavy_check_mark: | $5 | $ 2.5| 
 | [Proxy IPV4](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.3 | $ 1.5 |
-| [Proxy Socks5](https://proxysocks5.com/) (UDP/VPN Support) | :heavy_check_mark:	  | :heavy_check_mark: | $ 4 | $ 2 |
+| [Proxy Socks5](https://proxysocks5.com/) (UDP/VPN/ShadowSocks Support) | :heavy_check_mark:	  | :heavy_check_mark: | $ 4 | $ 2 |
 | [ProxyScrape](https://t.co/ZE2OC5iHau) | :x:  | :heavy_check_mark: | :x: | $ 1.9 | 
 | [Proxy Elite](https://proxyelite.info/) (UDP Support) | :x:	  | :heavy_check_mark: | :x: | $ 0.09 |
 | [My Private Proxy](https://www.myprivateproxy.net/billing/aff.php?aff=3425)  | :x:	  | :heavy_check_mark: |  :x: | $ 2.49 |
