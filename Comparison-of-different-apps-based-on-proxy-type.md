@@ -11,6 +11,7 @@
 | [CastarSDK](https://t.co/CWeXsOqOmH) | :heavy_check_mark:	  | :x: |No limit|1| Paypal, Crypto|
 | [Grass](https://t.co/hpl30lW4cP) | :heavy_check_mark:	  | :x: |No limit|1| Crypto |
 | [Wipter](https://wipter.com/register?via=CE5979A505) | :heavy_check_mark:	  | :x: |No limit|1| Crypto |
+| [URnetwork](https://ur.io/c?bonus=YSC0T7) | :heavy_check_mark:	  | :x: |No limit|1| Rewards |
 | [Uprock](https://t.co/xwUf7kY9U0) | :heavy_check_mark:	  | :x: |No limit|1| Crypto |
 | [CryptoProxy](https://cryptoproxy.page.link/3J4ASzZ2tf58M77dA) | :heavy_check_mark:	  | :x: |No limit|1| Crypto|
 | [Nodepay](https://app.nodepay.ai/register?ref=jQKVeB8MZjYfTcq) | :heavy_check_mark:	  | :x: |3|1| Rewards|
