@@ -38,7 +38,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 |  :--- |  :---: | 
 | [Oracle](https://developer.oracle.com/free.html) | Upto 4 instances Free Life Time|
 | [Digital Ocean](https://m.do.co/c/2f5cd29128a9)  |  $200 for 60 days |
-| [Vultr](https://www.vultr.com/?ref=9486821-8H)  |  $100 Free credit |
+| [Vultr](https://www.vultr.com/?ref=9486819)  |  $100 Free credit |
 | [Linode](https://www.linode.com/lp/free-credit-100/ )  |  $100 Free credit|
 | [Kamatera](https://go.cloudwm.com/visit/?bta=36299&brand=kamatera) |$100 Free credit for 30 days|
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 2 hours|
