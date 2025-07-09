@@ -17,5 +17,6 @@ You have arrived at the official wiki page of [InternetIncome](https://github.co
 * [Known Issues](https://github.com/engageub/InternetIncome/wiki/Known-Issues)
 * [Steps to Debug if the Application is Not Running](https://github.com/engageub/InternetIncome/wiki/Steps-to-Debug-if-the-Application-is-Not-Running)
 * [NP_COOKIE for nodepay app](https://github.com/engageub/InternetIncome/wiki/NP_COOKIE-for-nodepay-app)
+* [CID for packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)
 * [Maintaining Optimal IP Coefficient for Gaganode](https://github.com/engageub/InternetIncome/wiki/Maintaining-Optimal-IP-Coefficient-for-Gaganode)
 
