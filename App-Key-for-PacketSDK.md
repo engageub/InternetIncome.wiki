@@ -8,7 +8,7 @@
 
     <img width="270" height="411" alt="image" src="https://github.com/user-attachments/assets/df9711ca-4169-4c1f-a00b-1abaa417880c" />
 
-5. Copy the key from the top right `App Details` as shown below.
+5. Copy the key from the top right `App Details` section as shown below.
 
    
 <img width="272" height="393" alt="image" src="https://github.com/user-attachments/assets/b2346e63-339e-4f40-ba98-ef98925a9b2a" />
