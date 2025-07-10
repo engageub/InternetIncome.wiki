@@ -1,6 +1,6 @@
 1. Login to [CastarSDK](https://center.castarsdk.com/)
 2. Create new app using the URL [Add App](https://center.castarsdk.com/center/addapp)
-3. Fill the details as shown below and create the app.
+3. Fill the details as shown below and create the app with any `Application Name`.
    <img width="901" height="634" alt="image" src="https://github.com/user-attachments/assets/70e4b9eb-838e-4d1b-b897-3b0ce9b82710" />
 
 4. After the application is created, visit the URL [App Data](https://center.castarsdk.com/center/appdata) and copy the `key` from `Application Details` as shown below.
