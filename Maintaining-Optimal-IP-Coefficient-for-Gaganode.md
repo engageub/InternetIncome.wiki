@@ -30,8 +30,8 @@ If another user is using an IP address from the same subnet as yours, it can als
 The following script removes IP addresses from the same subnet to increase the reward rate.
 By following these guidelines, you can ensure that your IP addresses contribute to maintaining the highest possible earnings.
 Just save this to .sh file and give permissions before running it.
-Input file is proxies.txt and output file after filtering the proxies is saved to filtered_proxies.txt.
-Copy the proxies from filtered_proxies.txt and use it. 
+Input file is `proxies.txt` and output file after filtering the proxies is saved to `filtered_proxies.txt`.
+Copy the proxies from `filtered_proxies.txt` and use it. 
 
 
 ```
