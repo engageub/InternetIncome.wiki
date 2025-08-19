@@ -15,4 +15,4 @@
 | 25. [LayerEdge](https://dashboard.layeredge.io/) InviteCode: `ex4Ko1oL` | 26. [Earn Taker](https://earn.taker.xyz?start=TZ2J4) | 27. [DeSpeed](https://app.despeed.net/register?ref=mKcmR7PU99w5) |
 | 28. [Naoris](https://naorisprotocol.network/) InviteCode: `mOF13FSa6ay8Q2Lf` | 29. [Sparkchain AI](https://sparkchain.ai/register/?r=46785443) | 30. [3DOS](https://t.co/s60fsnmXJk)
 | 31. [Nodego](https://app.nodego.ai/r/NODE3B411A0EB454) | 32. [OptimAI](https://node.optimai.network/register?ref=27871916)| 33. [Flow3](https://app.flow3.tech/sign-up?ref=7pgpXJRace)
-| 34. [Titan](https://edge.titannet.info/signup?inviteCode=ESTWVWQ2) | 34. [Hednet](https://app.hednet.io/register?referral_code=R0T5ZW1N) |
+| 34. [Titan](https://edge.titannet.info/signup?inviteCode=ESTWVWQ2) | 35. [Hednet](https://app.hednet.io/register?referral_code=R0T5ZW1N) |
