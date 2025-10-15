@@ -1,6 +1,6 @@
 ### 🤔	How to use residential proxies❓	
 If you wish to use proxies, you need to set the value of variable `USE_PROXIES` to `true` in `properties.conf` file.
-Then, create a file name proxies.txt in the same folder you have `internetIncome.sh` file.
+Then, create a file name `proxies.txt` in the same folder you have `internetIncome.sh` file.
 Add your proxies in each line in the format `protocol://user:pass@ip:port` or `protocol://ip:port`
 Example `proxies.txt` file below. 
 ### Proxy list example format
