@@ -19,7 +19,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [IPRoyal](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.7 | $ 1.39 |
 | [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3 | $ 2.25 |
 | [Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3.49 | $ 1.99 | 
-| [Proxy Sale](https://proxy-sale.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.50 | $ 1.80 |
+| [Geonix](https://geonix.com/?partner_link=KYf46DzjGc)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.50 | $ 1.80 |
 | [Private Proxy](https://app.privateproxy.me/from/40886)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 5 | $ 3 |
 | [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https://rayobyte.com)  | :heavy_check_mark:| :heavy_check_mark: | $5 | $ 2.5| 
 | [Proxy IPV4](https://proxy-ipv4.com/)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.3 | $ 1.5 |
