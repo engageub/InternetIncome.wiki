@@ -31,7 +31,17 @@ sudo docker container ls -a | awk '{print $1}' | xargs sudo docker rm -f
 sudo docker system prune -f -a
 ```
 ### 🤔	Why is my IP address classified as non-residential by the application, despite it being a residential IP❓		
-Each application queries various services to determine whether an IP address is residential. However, these services may not always be aligned with the most current data. As a result, an IP address may occasionally be misclassified as non-residential.
+Different applications rely on specific proxy intelligence services to determine IP details. Because these services may not always be synchronized or updated, the information shown can sometimes be inaccurate.
+You can verify the current classification of your IP using a tool such as:
+```
+https://check-host.net/ip-info?host=95.135.139.48
+```
+If the displayed information is incorrect, please contact the corresponding proxy service so they can update their records.
+Additionally, contact the support team for the application you are using and ask which proxy intelligence service they rely on for IP classification. Once confirmed, you can reach out to that service to have the details updated.
+If the application uses **MaxMind**, you can submit an IP correction using the following link:
+```
+https://www.maxmind.com/en/geoip-location-correction
+```
 
 ### 🤔 Why are some of the containers for the same application offline❓
 If your proxies are working properly, ensure that your CPU usage remains below 80% and that you have enough available RAM. Otherwise, high CPU usage or insufficient RAM could cause the issue you are experiencing. In addition to this, the application website may also be throttling the requests either due to multiple authentication requests in a short period or the request may be timing out, etc. 
