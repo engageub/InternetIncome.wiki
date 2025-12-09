@@ -20,7 +20,11 @@ If you are using [test](https://github.com/engageub/InternetIncome/tree/test) br
 ### 🤔 How to use multiple accounts❓		
 For multiple users to use the same host, simply create different folders, download the script in each folder, and set the configuration. It is recommended not to create multiple accounts for yourself. 
 ### 🤔 How to auto-update containers❓
-To auto-update all containers on the host, run the following command.
+This feature has been implemented in the [test](https://github.com/engageub/InternetIncome/tree/test) branch.
+To enable it, set the `AUTO_UPDATE_CONTAINERS` property to `true` in the `properties.conf` file.
+Once enabled, the system will automatically update all bandwidth-sharing container Docker images that use the `latest` tag.
+If you are using the [main](https://github.com/engageub/InternetIncome/tree/main) branch and wish to enable automatic updates for all containers on the host, run the following command:
+
 ```
 sudo docker run --detach --name watchtower --restart always --volume /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower
 ```
