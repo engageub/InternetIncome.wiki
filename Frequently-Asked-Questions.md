@@ -96,16 +96,15 @@ sudo bash updateProxies.sh
 
 ### 🤔 How to run new application containers without stopping already running containers❓
 This feature is currently available only in the [test](https://github.com/engageub/InternetIncome/tree/test) branch.
-
 To start new applications after the script has already been launched, use the `--startOnly` parameter.
 This does not require adding configuration entries to the `properties.conf` file. Instead, the configuration must be passed via the command line.
-
 For example, if you want to start `Bitping`, retrieve the required configuration variable names from the `properties.conf` file.
 Make sure to use single quotes for the values, as shown below:
 
 ```
 sudo bash internetIncome.sh --startOnly -e BITPING_EMAIL='your_email' -e BITPING_PASSWORD='your_password'
 ```
+The limitation is that containers requiring exposed ports may not be accessible via IP:PORT, because those ports must be opened when the proxy container starts.
 
 ### 🤔 How to use the app with multiple IP or VPN❓
 For advanced users seeking to utilize multiple IPs or VPNs, please refer to the [test](https://github.com/engageub/InternetIncome/tree/test) branch.
