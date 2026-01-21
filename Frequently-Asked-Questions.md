@@ -106,6 +106,11 @@ sudo bash internetIncome.sh --startOnly -e BITPING_EMAIL='your_email' -e BITPING
 ```
 The limitation is that containers requiring exposed ports may not be accessible via IP:PORT, because those ports must be opened when the proxy container starts.
 
+### 🤔 How to check whether a SOCKS5 proxy supports UDP❓
+To determine whether a SOCKS5 proxy supports UDP, please refer to the following script repository and its accompanying `README` file. The repository includes the `udpchk.py` script along with usage instructions and example commands.
+```
+https://github.com/semigodking/socks5chk
+```
 ### 🤔 How to use the app with multiple IP or VPN❓
 For advanced users seeking to utilize multiple IPs or VPNs, please refer to the [test](https://github.com/engageub/InternetIncome/tree/test) branch.
 For detailed instructions on configuring VPNs, consult the [Multi VPN Setup](https://github.com/engageub/InternetIncome/wiki/Multi-VPN-setup) guide on the wiki.
