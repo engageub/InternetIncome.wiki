@@ -62,7 +62,10 @@ If the issue is related to DNS queries and you are using proxies, then please us
 
 
 ### 🤔 Why is the Mysterium node not working❓
-If you are using a proxy instead of a direct connection, you may see the node online but no earnings. There is an ongoing issue here https://github.com/xjasonlyu/tun2socks/issues/262. 
+If you are using a proxy instead of a direct connection, you may see the node online but no earnings. There is an ongoing issue here https://github.com/xjasonlyu/tun2socks/issues/262.
+ 
+**Please use [test](https://github.com/engageub/InternetIncome/tree/test) branch with `TUN2PROXY` enabled or use [tunproxy](https://github.com/engageub/InternetIncome/tree/tunproxy) branch for Mysterium till the issue gets resolved.**
+
 However, note that Mysterium works with VPN and IP. Please use the [test](https://github.com/engageub/InternetIncome/tree/test) branch if you would like to use multiple VPNs or IPs.
 It is crucial to understand that the Mysterium node operates differently from other applications, as it necessitates the enabling of UDP (User Datagram Protocol). This protocol is essential for the proper functioning of the Mysterium node. In the case of utilizing SOCKS5 proxies, it is imperative to confirm with your provider whether UDP is enabled for your specific SOCKS5 proxy. When utilizing a direct internet connection, it is imperative to ensure that your firewall is configured to allow UDP traffic.
 
