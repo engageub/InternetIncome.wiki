@@ -44,6 +44,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 | [Play with Docker](https://labs.play-with-docker.com/) | Free docker host every 2 hours|
 | [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a)| 10 Gbps Network Servers|
 | [ZapHosting](https://zap-hosting.com/a/6d412781499087c79c66c7dc78f10077fbf43a0d)| Life Time VPS (CouponCode: `engageub-a-1273`) |
+| [C-Servers](https://web.c-servers.co.uk/r/35) | Yearly plans at ~$10 |
 
 ## VPN Providers
 * Very few VPN providers support residential. If the below table has to be updated, please raise an issue or open a discussion. 
