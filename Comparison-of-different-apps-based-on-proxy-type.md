@@ -6,7 +6,7 @@
 | [Honeygain](https://t.co/Xo1FwoUJx1) | :heavy_check_mark:	  | :x: |10|1| Crypto, Paypal |
 | [IPRoyal](https://t.co/7hZUclQbCd)  | :heavy_check_mark:	  | :x: |No limit|1|Crypto, Paypal|
 | [Ebesucher](https://www.ebesucher.com/?ref=engageub)  | :heavy_check_mark:	  | :x: |No limit|1| Paypal|
-| [PacketSDK](https://t.co/MWQ3piePsK) | :heavy_check_mark:	  | :x: |No limit|1| Paypal, Crypto|
+| [PacketSDK](https://t.co/Ub4X3je9Te) | :heavy_check_mark:	  | :x: |No limit|1| Paypal, Crypto|
 | [CastarSDK](https://t.co/C5r8mtegIJ) | :heavy_check_mark:	  | :x: |No limit|1| Paypal, Crypto|
 | [Grass](https://t.co/hpl30lW4cP) | :heavy_check_mark:	  | :x: |No limit|1| Crypto |
 | [Wipter](https://wipter.com/register?via=CE5979A505) | :heavy_check_mark:	  | :x: |No limit|1| Crypto |
