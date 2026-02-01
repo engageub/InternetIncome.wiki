@@ -68,6 +68,9 @@ If you are using the [main](https://github.com/engageub/InternetIncome/tree/main
 
 If you are using the [test](https://github.com/engageub/InternetIncome/tree/test) branch, enable `TUN2PROXY` or use the [tunproxy](https://github.com/engageub/InternetIncome/tree/tunproxy) branch instead.
 
+### 🤔 Why is the Mysterium node showing "Monitoring failed"❓
+The most likely reason is that you can only run one node per public IP address. When you try running multiple nodes on the same IP, only one gets accepted by the network while the others show as offline or monitoring failed.
+"Monitoring failed" status indicates network connection issues with your nodes. This could be related to NAT configuration, DNS issues, or firewall problems. To run multiple nodes successfully, each one needs its own unique public IP - either through separate routers with different IPs, different locations, or cloud providers.
 
 ### 🤔 Where is Mysterium data stored❓
 The data of your Mysterium keys is stored in the designated `mysterium-data` folder, located in the same directory as the script. It is crucial to note that the script does not remove or delete this folder, as it contains your private keys. Losing these keys would necessitate the payment for a new Mysterium node.
