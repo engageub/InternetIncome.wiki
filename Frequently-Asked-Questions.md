@@ -84,9 +84,12 @@ If your VPS IP is not accessible globally, please run the following command to g
 ```
 ssh -R 80:127.0.0.1:2000 serveo.net
 ```
-An alternative is localhost.run, use this if serveo.net is busy.
+Please find the alternatives below if the above command does not work.
 ```
 ssh -R 80:127.0.0.1:2000 nokey@localhost.run
+```
+```
+ssh -p 443 -R0:127.0.0.1:2000 free.pinggy.io
 ```
 
 In the above command, 2000 represents the port number of your localhost or 127.0.0.1. For each browser instance, there is a separate port number. Please change the port number accordingly. You will receive a URL after running the above command which can be accessed globally. 
