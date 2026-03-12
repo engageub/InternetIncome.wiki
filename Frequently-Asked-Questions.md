@@ -98,6 +98,7 @@ In the above command, 2000 represents the port number of your localhost or 127.0
 The UUID or node IDs are required to identify your unique nodes in the Earnapp dashboard. These nodes are stored in the `earnapp.txt` file and are not deleted. The same node IDs will be used when you start the application again. You do not need to delete existing nodes in the dashboard and add them again when you use the `--delete` option.  If you already have an existing node and would like to use it via the script you may add it in the `earnapp.txt` file in the same format as the existing file.
 
 ### 🤔 How to replace proxies for already running containers❓
+This feature is currently available only in the [test](https://github.com/engageub/InternetIncome/tree/test) branch with `DNS_OVER_HTTPS` enabled.
 If you wish to use change proxies for already running containers due to bad proxies or proxies being offline, update them in `proxies.txt` and remove your old proxies. Make sure you have the same number of proxies as you had earlier in the `proxies.txt` file. Then run the following command.
 ```
 sudo bash updateProxies.sh
