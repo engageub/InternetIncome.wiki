@@ -40,6 +40,4 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 9. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
-10. 📈 **[Maintaining Optimal IP Coefficient for Gaganode](https://github.com/engageub/InternetIncome/wiki/Maintaining-Optimal-IP-Coefficient-for-Gaganode)**  
-
 Happy earning! 🚀💸
