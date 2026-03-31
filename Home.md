@@ -40,10 +40,6 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 9. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
-10. 🔑 **[App Key for CastarSDK](https://github.com/engageub/InternetIncome/wiki/App-Key-for-CastarSDK)**  
-
-11. 🔑 **[App Key for PacketSDK](https://github.com/engageub/InternetIncome/wiki/App-Key-for-PacketSDK)**  
-
-12. 📈 **[Maintaining Optimal IP Coefficient for Gaganode](https://github.com/engageub/InternetIncome/wiki/Maintaining-Optimal-IP-Coefficient-for-Gaganode)**  
+10. 📈 **[Maintaining Optimal IP Coefficient for Gaganode](https://github.com/engageub/InternetIncome/wiki/Maintaining-Optimal-IP-Coefficient-for-Gaganode)**  
 
 Happy earning! 🚀💸
