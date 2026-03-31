@@ -36,7 +36,7 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 7. 🔍 **[Steps to Debug if the Application is Not Running](https://github.com/engageub/InternetIncome/wiki/Steps-to-Debug-if-the-Application-is-Not-Running)**  
 
-8. 🍪 **[NP_COOKIE for Nodepay app](https://github.com/engageub/InternetIncome/wiki/NP_COOKIE-for-nodepay-app)**  
+8. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
 
 9. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
