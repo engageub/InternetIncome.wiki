@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🔀 InternetIncome — Network Settings vs Proxy Container Type</h1>
 <p>This table shows which TUN proxy container is launched based on the combination of network flags set in <code>properties.conf</code> and the branch being used.</p>
 
 Network Settings | Main Branch | Test Branch
