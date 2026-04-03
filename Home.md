@@ -21,6 +21,7 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 - 🔒 **[Multi VPN Setup](https://github.com/engageub/InternetIncome/wiki/Multi-VPN-Setup)**  
 - 🆔 **[Multi IP Setup](https://github.com/engageub/InternetIncome/wiki/Multi-IP-Setup)**  
 - 📝 **[Formatting proxies to user:password@ip:port](https://github.com/engageub/InternetIncome/wiki/Formatting-proxies-to-user:password@ip:port)**  
+- 🔄 **[Network Settings vs Proxy Container Type](https://github.com/engageub/InternetIncome/wiki/Network-Settings-vs-Proxy-Container-Type)**
 
 ## 📊 Comparisons & Resources
 
