@@ -5,8 +5,8 @@
 | 7. [Repocket](https://link.repocket.co/pV1G)  | 8. [Traffmonetizer](https://traffmonetizer.com/?aff=4211)  | 9. [ProxyLite](https://proxylite.ru/?r=AXLDPNX5)  |
 | 10. [BitPing](https://app.bitping.com/?r=drPpp600) | 11. [Ebesucher](https://www.ebesucher.com/?ref=engageub) (Private autosurf with cookies accepted) |12. [Mysterium](https://mystnodes.co/?referral_code=xejcELAJ368e6PYnB30VHAnNKn30Aa6wKygVZdam)  |
 | 13. [Adnade](https://t.co/KthcbzPa08) (Private autosurf) | 14. [EarnFM](https://t.co/SX6ggtooDW)  | 15. [Bytelixir](https://t.co/MNaVYiALR5) (Windows & Android) |
-| 16. [PassiveApp](https://passiveapp.com/i/KWc0pl) | 17. [PacketSDK](https://packetsdk.com/?r=4q2rAz0w) | 18. [Wipter](https://wipter.com/register?via=CE5979A505) |
-| 19. [Salad](https://salad.com/) (Use code `WM5ZHG` for a 2x earning rate bonus!) (Windows) | 20. [URnetwork](https://ur.io/c?bonus=YSC0T7) (Refer code: `YSC0T7`) | 21. [PacketShare](https://www.packetshare.io/?code=2B7D5FCA803BF802) |
+| 16. [PassiveApp](https://passiveapp.com/i/KWc0pl) | 17. [WizardGain](https://t.co/NBMM8abxi0) | 18. [Wipter](https://wipter.com/register?via=CE5979A505) |
+| 19. [Salad](https://salad.com/) (Use code `WM5ZHG` for a 2x earning rate bonus!) (Windows) | 20. [URnetwork](https://ur.io/c?bonus=YSC0T7) (Refer code: `YSC0T7`) | 21.  |
 | 22. [ByteBenifit](https://bytebenefit.io/invited?ref=nD8Rtx)  | 23. [Earn.cc](https://t.co/8QZinAmqfW) | 24. [Cash Raven](https://cashraven.io/) (Mobile device) |
 | 25. [Spide Network](https://spide.network/register.html?ed98b1) | 26. [Pi](https://minepi.com/engageub) (Windows and Mac-OS) | 27. [Addon Money](https://addon.money/p/309409) (Browser Extension)
 | 28. [Bless Network](https://bless.network/dashboard?ref=W3GKB5) (Browser Extension) | 29. [Slice](https://addslice.com/?crew=S2FLb) (Browser Extension) | 30. [AntGain](https://t.co/0phceMTJhF)|
