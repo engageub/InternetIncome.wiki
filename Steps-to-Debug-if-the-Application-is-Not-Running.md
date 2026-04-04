@@ -15,8 +15,8 @@ To effectively debug issues, enabling container logs is **essential** 🔍. Plea
    (Replace `<CONTAINER_NAME>` with the actual name of the container you want to debug 🔧)
 
 5. Some applications need **UDP connections** 🌐  
-   In that case, check the **tun2socks** container logs for connectivity issues:  
+   In that case, check the **TUN** container logs for connectivity issues:  
    ```
    sudo docker container logs <TUN_CONTAINER_NAME>
    ```  
-   (Replace `<TUN_CONTAINER_NAME>` with your proxy or tun2socks container name)
+   (Replace `<TUN_CONTAINER_NAME>` with your proxy or **TUN** container name)
