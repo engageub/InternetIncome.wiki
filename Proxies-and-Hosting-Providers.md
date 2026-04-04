@@ -7,14 +7,10 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 ## Proxy Providers
 
-### **Special Offer** on [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome)
-
-- Use code **ASHBURN2026** to get 25% on ISP Plans.
-
-
 | Name/Link | Residential/ISP | Datacenter | Static Residential Price/Month| Static DataCenter Price/Month|
 |  :--- |  :---: |  :---: | :---: | :---: |
 | [Proxiware](https://t.co/MBW7AlhT1Z) (UDP Support) | :heavy_check_mark:	  | :heavy_check_mark: | $ 1 | $ 0.6 |
+| [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome) (UDP Support) | :heavy_check_mark:	  | :x: | $ 1.5 | :x: |
 | [IPRoyal](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.7 | $ 1.39 |
 | [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3 | $ 2.25 |
 | [Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 3.49 | $ 1.99 | 
