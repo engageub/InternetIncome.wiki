@@ -20,3 +20,4 @@ To effectively debug issues, enabling container logs is **essential** 🔍. Plea
    sudo docker container logs <TUN_CONTAINER_NAME>
    ```  
    (Replace `<TUN_CONTAINER_NAME>` with your proxy or **TUN** container name)
+6. If the application is experiencing network issues while your proxies are functioning properly, please contact the appropriate application support team or Discord group to check for any ongoing issues.
