@@ -64,10 +64,6 @@ If the issue is related to DNS queries and you are using proxies, then please us
 ### 🤔 Why is the Mysterium node not working❓
 It is crucial to understand that the Mysterium node operates differently from other applications, as it necessitates the enabling of UDP (User Datagram Protocol). This protocol is essential for the proper functioning of the Mysterium node. In the case of utilizing SOCKS5 proxies, it is imperative to confirm with your provider whether UDP is enabled for your specific SOCKS5 proxy. When utilizing a direct internet connection, it is imperative to ensure that your firewall is configured to allow UDP traffic. 
 
-If you are using the [main](https://github.com/engageub/InternetIncome/tree/main) branch, ensure that `USE_DNS_OVER_HTTPS` is set to `true`.
-
-If you are using the [test](https://github.com/engageub/InternetIncome/tree/test) branch, enable `TUN2PROXY` or use the [tunproxy](https://github.com/engageub/InternetIncome/tree/tunproxy) branch instead.
-
 ### 🤔 Why is the Mysterium node showing "Monitoring failed"❓
 The most likely reason is that you can only run one node per public IP address. When you try running multiple nodes on the same IP, only one gets accepted by the network while the others show as offline or monitoring failed.
 "Monitoring failed" status indicates network connection issues with your nodes. This could be related to NAT configuration, DNS issues, or firewall problems. To run multiple nodes successfully, each one needs its own unique public IP - either through separate routers with different IPs, different locations, or cloud providers.
