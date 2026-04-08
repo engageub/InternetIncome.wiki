@@ -1,5 +1,3 @@
-# Mysterium Node – Access Workaround for Initial Payment
-
 ## Issue
 
 After the recent Mysterium update, ports are no longer directly accessible through TUN containers.  
