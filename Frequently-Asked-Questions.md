@@ -73,6 +73,9 @@ The data of your Mysterium keys is stored in the designated `mysterium-data` fol
 Therefore, it is imperative to exercise caution and ensure the safety and security of the `mysterium-data` folder, as it contains sensitive and valuable information. By taking appropriate measures to preserve and back up this data, you can mitigate the risk of potential loss and subsequent financial implications.
 
 ### 🤔 How to access 127.0.0.1 URLs if GUI is not available in Linux ❓
+For Mysterium Nodes setup and initial payment, refer to:
+[Accessing Mysterium Nodes for Initial Payment](https://github.com/engageub/InternetIncome/wiki/Accessing-Mysterium-Nodes-for-Initial-Payment).
+
 If your VPS does not have port restrictions to access your VPS IP globally, you can access your localhost URLs by replacing them with your VPS IP address.
 For example, if your VPS IP address is 2.4.75.2 and you wish to access your localhost URL http://127.0.0.1:2000, then replace the IP with your VPS IP to access it elsewhere. The URL to access directly using VPS IP would be http://2.4.75.2:2000.
 
