@@ -31,6 +31,9 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 5. 🏠 **[Proxies and Hosting Providers](https://github.com/engageub/InternetIncome/wiki/Proxies-and-Hosting-Providers)**  
    Recommended proxy providers & hosting options
 
+6. 💸 **[Earn more with your SOCKS5 Proxies](https://github.com/engageub/InternetIncome/wiki/%F0%9F%92%B8-Earn-More-with-Your-SOCKS5-Proxies)**  
+   Turn your proxies into extra passive income
+
 ## 🛠️ Troubleshooting & Tips
 
 6. ⚠️ **[Known Issues](https://github.com/engageub/InternetIncome/wiki/Known-Issues)**  
