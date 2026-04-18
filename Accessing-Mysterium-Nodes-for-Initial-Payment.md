@@ -1,6 +1,6 @@
 ## Issue
 
-After the recent Mysterium update, ports are no longer directly accessible through TUN containers.  
+If the ports are not accessible, use the mentioned method below.
 This affects the initial node registration and payment process.
 
 **Important Notes:**
