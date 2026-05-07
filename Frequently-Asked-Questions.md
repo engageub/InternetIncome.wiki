@@ -26,7 +26,7 @@ Once enabled, the system will automatically update all bandwidth-sharing contain
 If you are using the [main](https://github.com/engageub/InternetIncome/tree/main) branch and wish to enable automatic updates for all containers on the host, run the following command:
 
 ```
-sudo docker run --detach --name watchtower --restart always --volume /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower
+sudo docker run --detach --name watchtower --restart always --volume /var/run/docker.sock:/var/run/docker.sock -e WATCHTOWER_CLEANUP=true containrrr/watchtower
 ```
 ### 🤔 How to clean up all docker containers on the host❓
 Please run the following command to delete all the running and stale containers on your host. The commands also delete stale docker images.
