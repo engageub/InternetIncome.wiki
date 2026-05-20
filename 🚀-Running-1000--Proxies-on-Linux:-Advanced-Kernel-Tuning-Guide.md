@@ -88,7 +88,7 @@ sudo sysctl -p
 
 ---
 
-### 🔄 Step 3: Reboot the System
+### 🔄 Step 3: Reboot the System (Optional)
 ```bash
 sudo reboot
 ```
