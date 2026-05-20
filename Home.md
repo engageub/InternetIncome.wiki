@@ -22,6 +22,8 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 - 🆔 **[Multi IP Setup](https://github.com/engageub/InternetIncome/wiki/Multi-IP-Setup)**  
 - 📝 **[Formatting proxies to user:password@ip:port](https://github.com/engageub/InternetIncome/wiki/Formatting-proxies-to-user:password@ip:port)**  
 - 🔄 **[Network Settings vs Proxy Container Type](https://github.com/engageub/InternetIncome/wiki/Network-Settings-vs-Proxy-Container-Type)**
+- 🚀 **[Running 1000 Proxies on Linux: Advanced Kernel Tuning Guide](https://github.com/engageub/InternetIncome/wiki/%F0%9F%9A%80-Running-1000--Proxies-on-Linux:-Advanced-Kernel-Tuning-Guide)**
+
 
 ## 📊 Comparisons & Resources
 
