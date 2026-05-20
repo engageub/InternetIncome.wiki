@@ -46,6 +46,13 @@ If the application uses **MaxMind**, you can submit an IP correction using the f
 ```
 https://www.maxmind.com/en/geoip-location-correction
 ```
+### 🤔 How to run over 1000 proxies❓
+
+To successfully run over **1,000 proxies** (Docker containers or processes), your Linux system needs proper tuning for high concurrency, file descriptors, and network performance.
+Please follow the guide mentioned below:
+
+🔗 **[Running 1000+ Proxies on Linux: Advanced Kernel Tuning Guide](https://github.com/engageub/InternetIncome/wiki/%F0%9F%9A%80-Running-1000--Proxies-on-Linux:-Advanced-Kernel-Tuning-Guide)**
+
 
 ### 🤔 Why are some of the containers for the same application offline❓
 If your proxies are working properly, ensure that your CPU usage remains below 80% and that you have enough available RAM. Otherwise, high CPU usage or insufficient RAM could cause the issue you are experiencing. In addition to this, the application website may also be throttling the requests either due to multiple authentication requests in a short period or the request may be timing out, etc. 
