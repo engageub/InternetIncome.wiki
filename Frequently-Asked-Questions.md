@@ -34,6 +34,12 @@ Please run the following command to delete all the running and stale containers 
 sudo docker container ls -a | awk '{print $1}' | xargs sudo docker rm -f
 sudo docker system prune -f -a
 ```
+### 🤔 How do I install or update Docker on the host?❓
+Please following command to install Docker or update the existing Docker version on the host:
+```
+sudo bash internetIncome.sh --install
+```
+
 ### 🤔	Why is my IP address classified as non-residential by the application, despite it being a residential IP❓		
 Different applications rely on specific proxy intelligence services to determine IP details. Because these services may not always be synchronized or updated, the information shown can sometimes be inaccurate.
 You can verify the current classification of your IP using a tool such as:
