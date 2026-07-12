@@ -14,7 +14,7 @@ Sign up here: [Passive App](https://passiveapp.com/i/KWc0pl)
 📖 **Instructions**: Check this guide → [Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)
 
 ### 4. **EarnFM Fleetshare + URnetwork** ⚡
-- Sign up for **EarnFM**: [EarnFM](https://t.co/SX6ggtooDW) and apply for **FleetShare**: [FleetShare](https://earn.fm/en/fleetshare)
+- Sign up for **EarnFM**: [EarnFM](https://t.co/SX6ggtooDW) and apply for **FleetShare**: [FleetShare](https://earn.fm/en/fleetshare); in the **Referred by** field, enter: `https://earn.fm/ref/ENGAOBBY`.
 - Sign up for **URnetwork**: [URnetwork](https://ur.io/c?bonus=YSC0T7) *(Use bonus code **YSC0T7** in settings for extra rewards)*
 
 #### How to set up with InternetIncome:
