@@ -24,7 +24,6 @@ c. Add your proxies to the `proxies.txt` file
 ⚠️ **Important**:  
 **Do NOT** set `USE_PROXIES` to `true` — this will create unnecessary proxy containers.
 
-e. Set your **`EARN_FM_API`** key and turn **`USE_EARN_FM_FLEETSHARE`** → `true`  
-f. Set your **`UR_AUTH_TOKEN`** and turn **`UR_NETWORK_PROXY_MODE`** → `true`  
+e. Set your **`UR_AUTH_TOKEN`** and turn **`UR_NETWORK_PROXY_MODE`** → `true`  
 
-g. Start the InternetIncome script and verify your proxies appear in the dashboards ✅
+f. Start the InternetIncome script and verify your proxies appear in the dashboards ✅
