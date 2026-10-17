@@ -1,5 +1,3 @@
-# DNS Leak: How to Check and What It Looks Like
-
 A DNS leak happens when your device or browser sends DNS queries outside the proxy/VPN tunnel, for example directly through the VPS's own resolver. 
 
 This page shows how to test for a DNS leak with the `CUSTOM_CHROME` option and how to read the result.
