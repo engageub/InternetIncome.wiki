@@ -38,12 +38,14 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 ## 🛠️ Troubleshooting & Tips
 
-6. ⚠️ **[Known Issues](https://github.com/engageub/InternetIncome/wiki/Known-Issues)**  
+7. ⚠️ **[Known Issues](https://github.com/engageub/InternetIncome/wiki/Known-Issues)**  
 
-7. 🔍 **[Steps to Debug if the Application is Not Running](https://github.com/engageub/InternetIncome/wiki/Steps-to-Debug-if-the-Application-is-Not-Running)**  
+8. 🔍 **[Steps to Debug if the Application is Not Running](https://github.com/engageub/InternetIncome/wiki/Steps-to-Debug-if-the-Application-is-Not-Running)**  
 
-8. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
+9. 🌐 **[DNS Leak Test: Example and How to Read It](https://github.com/engageub/InternetIncome/wiki/DNS-Leak-Test:-Example-and-How-to-Read-It)**
 
-9. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
+10. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
+
+11. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
 Happy earning! 🚀💸
