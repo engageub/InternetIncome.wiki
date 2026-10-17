@@ -15,8 +15,6 @@ This page shows how to test for a DNS leak with the `CUSTOM_CHROME` option and h
 
 **Both should show the same location.** If the DNS servers show a different location, such as your VPS location, DNS requests are not going through the proxy and there is a DNS leak.
 
-> The test resolves 50 random domain names (25 IPv4-only and 25 IPv6-only) and reports which DNS servers answered them.
-
 ## Example 1: DNS leak
 
 <img width="987" height="649" alt="2fb9b44d-281b-4d28-8179-72b040154d8d" src="https://github.com/user-attachments/assets/0cf0a25c-d052-4a81-b4fc-31307e74897f" />
