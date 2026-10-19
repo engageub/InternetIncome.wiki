@@ -19,7 +19,7 @@ If the DNS servers show a different location (such as your VPS location), DNS qu
 ---
 
 ### 🔴 Example 1: DNS leak
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/f8fc2194-3745-4fea-a93f-f821520492f0" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/1db80c5f-6af6-4914-99b6-aabf83c9ca5c" />
 
 | Field          | Value                                                      |
 |----------------|------------------------------------------------------------|
@@ -36,7 +36,7 @@ DNS queries are leaving through a different path than your traffic.
 ---
 
 ### 🟢 Example 2: No DNS leak
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/35fb2af6-007b-4687-aacf-46da6b516b1a" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/076d1984-c4f3-4798-bf30-75d922cc532a" />
 
 | Field          | Value                                       |
 |----------------|---------------------------------------------|
