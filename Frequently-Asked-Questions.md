@@ -20,14 +20,9 @@ If you are using [test](https://github.com/engageub/InternetIncome/tree/test) br
 ### 🤔 How to use multiple accounts❓		
 For multiple users to use the same host, simply create different folders, download the script in each folder, and set the configuration. It is recommended not to create multiple accounts for yourself. 
 ### 🤔 How to auto-update containers❓
-This feature has been implemented in the [test](https://github.com/engageub/InternetIncome/tree/test) branch.
-To enable it, set the `AUTO_UPDATE_CONTAINERS` property to `true` in the `properties.conf` file.
-Once enabled, the system will automatically update all bandwidth-sharing container Docker images that use the `latest` tag.
-If you are using the [main](https://github.com/engageub/InternetIncome/tree/main) branch and wish to enable automatic updates for all containers on the host, run the following command:
+To enable automatic updates, set `AUTO_UPDATE_CONTAINERS` property to `true` in the `properties.conf` file.
+Once enabled, the system will automatically update all bandwidth-sharing container Docker images that use the `latest`, `arm64v8` or `arm32v7` tags.
 
-```
-sudo docker run -d --name watchtower --restart always --mount type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock -e WATCHTOWER_CLEANUP=true --no-healthcheck ghcr.io/nicholas-fedor/watchtower:nightly
-```
 ### 🤔 How to clean up all docker containers on the host❓
 Please run the following command to delete all the running and stale containers on your host. The commands also delete stale docker images.
 ```
