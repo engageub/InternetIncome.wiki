@@ -9,6 +9,7 @@ Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
 | Name/Link | Residential/ISP | Datacenter | Static Residential Price/Month| Static DataCenter Price/Month|
 |  :--- |  :---: |  :---: | :---: | :---: |
+| [BirdProxies](https://birdproxies.com/@internetincome) | :heavy_check_mark:	  | :x: | $ 1.51 | :x: |
 | [Proxiware](https://t.co/MBW7AlhT1Z) (UDP Support) | :heavy_check_mark:	  | :heavy_check_mark: | $ 1 | $ 0.6 |
 | [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome) (UDP Support) | :heavy_check_mark:	  | :x: | $ 1.5 | :x: |
 | [IPRoyal](https://t.co/ivkOMQitjP)  | :heavy_check_mark:	  | :heavy_check_mark: | $ 2.7 | $ 1.39 |
