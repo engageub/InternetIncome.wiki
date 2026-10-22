@@ -23,7 +23,7 @@ Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$
 | ![](https://www.google.com/s2/favicons?domain=ashburnproxies.com&sz=16) [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome) (UDP Support) | ✔️ | ❌ | $ 1.5 | ❌ |
 | ![](https://www.google.com/s2/favicons?domain=iproyal.com&sz=16) [IPRoyal](https://t.co/ivkOMQitjP) | ✔️ | ✔️ | $ 2.7 | $ 1.39 |
 | ![](https://www.google.com/s2/favicons?domain=proxy-seller.com&sz=16) [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ) | ✔️ | ✔️ | $ 3 | $ 2.25 |
-| <img src="https://icons.duckduckgo.com/ip3/proxy-cheap.com.ico" width="16" height="16" alt=""> [Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X) | ✔️ | ✔️ | $ 3.49 | $ 1.99 |
+| ![](https://www.google.com/s2/favicons?domain=app.proxy-cheap.com&sz=16) [Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X) | ✔️ | ✔️ | $ 3.49 | $ 1.99 |
 | ![](https://www.google.com/s2/favicons?domain=geonix.com&sz=16) [Geonix](https://geonix.com/?partner_link=KYf46DzjGc) | ✔️ | ✔️ | $ 2.50 | $ 1.80 |
 | ![](https://www.google.com/s2/favicons?domain=privateproxy.me&sz=16) [Private Proxy](https://app.privateproxy.me/from/40886) | ✔️ | ✔️ | $ 5 | $ 3 |
 | ![](https://www.google.com/s2/favicons?domain=rayobyte.com&sz=16) [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https%3A%2F%2Frayobyte.com) | ✔️ | ✔️ | $5 | $ 2.5 |
@@ -49,7 +49,7 @@ Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$
 | ![](https://www.google.com/s2/favicons?domain=iximiuz.com&sz=16) [Iximiuz](https://labs.iximiuz.com/playgrounds/docker) | Free docker host with limitations |
 | ![](https://www.google.com/s2/favicons?domain=gthost.com&sz=16) [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a) | 10 Gbps Network Servers |
 | ![](https://www.google.com/s2/favicons?domain=zap-hosting.com&sz=16) [ZapHosting](https://zap-hosting.com/a/6d412781499087c79c66c7dc78f10077fbf43a0d) | Life Time VPS (CouponCode: `engageub-a-1273`) |
-| <img src="https://icons.duckduckgo.com/ip3/c-servers.co.uk.ico" width="16" height="16" alt=""> [C-Servers](https://web.c-servers.co.uk/r/35) | Yearly plans at ~$10 |
+| ![](https://www.google.com/s2/favicons?domain=web.c-servers.co.uk&sz=16) [C-Servers](https://web.c-servers.co.uk/r/35) | Yearly plans at ~$10 |
 
 ## VPN Providers
 
