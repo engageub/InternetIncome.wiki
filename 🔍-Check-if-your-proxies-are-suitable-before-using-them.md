@@ -35,6 +35,13 @@ This page lists tools that do that check for you. 🛠️
 2. Paste one **IP address** per line (e.g. `1.2.3.4`)
 3. Read the results and keep only the clean IPs
 
+<details>
+<summary>▶ Click here to watch the demo and purchase</summary>
+
+  https://github.com/user-attachments/assets/95ec3da9-a8ba-4498-aea5-93ca47365d43
+
+</details>
+
 > 🔐 **Tip:** The web checker accepts plain IP addresses, so you don't need to paste the full proxy. Use just the IP instead of `ip:port:user:pass` to avoid leaking your proxy password to a third-party site. The check is about the IP's reputation, so the port and login aren't needed.
 
 ### 💻 Option 2: Open-source CLI
