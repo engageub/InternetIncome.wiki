@@ -44,8 +44,11 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 9. 🌐 **[DNS Leak Test: Example and How to Read It](https://github.com/engageub/InternetIncome/wiki/DNS-Leak-Test:-Example-and-How-to-Read-It)**
 
-10. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
+10. 🔍 **[Check if your proxies are suitable before using them
+](https://github.com/engageub/InternetIncome/wiki/%F0%9F%94%8D-Check-if-your-proxies-are-suitable-before-using-them)**
 
-11. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
+11. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
+
+12. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
 Happy earning! 🚀💸
