@@ -30,5 +30,7 @@
 | ![](https://www.google.com/s2/favicons?domain=bytelixir.com&sz=16) [Bytelixir](https://t.co/MNaVYiALR5) | ✔️ | ✔️ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=bitcoin.org&sz=16) Crypto |
 | ![](https://www.google.com/s2/favicons?domain=salad.com&sz=16) [Salad](https://salad.com/) | ✔️ | ✔️ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=paypal.com&sz=16) Paypal |
 
-- No Limit indicates that the website has not mentioned any specifics and multiple proxies were working. Try to use 1 device per IP.
-- To convert crypto to other wallets or currencies, you may use [BestChange](https://www.bestchange.com/?p=1252652).
+* [Click here](https://i.ibb.co/fGQD0THT/comparison-table-screenshot.png) to view the screenshot above as some browsers don't support checkmarks. 
+* No Limit indicates that the website has not mentioned any specifics and multiple proxies were working. Try to use 1 device per IP.
+* To convert crypto to other wallets or currencies, you may use [BestChange](https://www.bestchange.com/?p=1252652).
+* The comparison mentioned above was updated on 23-10-2026 and may be subject to change later.
