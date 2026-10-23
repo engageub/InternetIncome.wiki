@@ -8,6 +8,14 @@ Sign up using the links below to get discounted prices or offers. Use only stati
 
 ![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=32) **[BirdProxies](https://birdproxies.com/@internetincome)**
 
+
+<details>
+<summary>▶ Click here to watch the demo and purchase</summary>
+
+  https://github.com/user-attachments/assets/95ec3da9-a8ba-4498-aea5-93ca47365d43
+
+</details>
+
 Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$1.51/month** per static residential IP.
 
 [**Get BirdProxies →**](https://birdproxies.com/@internetincome)
