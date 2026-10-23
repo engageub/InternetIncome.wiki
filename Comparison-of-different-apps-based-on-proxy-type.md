@@ -32,4 +32,4 @@
 
 - No Limit indicates that the website has not mentioned any specifics and multiple proxies were working. Try to use 1 device per IP.
 - To convert crypto to other wallets or currencies, you may use [BestChange](https://www.bestchange.com/?p=1252652).
-- The comparison mentioned above was updated on 25-04-2024 and may be subject to change later.
+- The comparison mentioned above was updated on 23-10-2026 and may be subject to change later.
