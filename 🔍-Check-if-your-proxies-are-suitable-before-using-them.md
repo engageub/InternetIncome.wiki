@@ -17,7 +17,7 @@ This page lists tools that do that check for you. 🛠️
 
 ## 📑 Tools
 
-1. **[🌐 IP Checker (web)](https://birdproxies.com/en/tools/earnapp-proxy-checker)**
+1. **[![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=16)](https://birdproxies.com/en/tools/earnapp-proxy-checker) [IP Checker (web)](https://birdproxies.com/en/tools/earnapp-proxy-checker)**
    Paste your proxy IPs (up to 50 at once) and get a clean/flagged result with the reason. No account or login needed. Easiest option for a quick check.
 
 2. **[💻 Proxy Checker (open-source CLI)](https://github.com/Birdproxies-com/earnapp-proxy-checker)**
@@ -31,7 +31,7 @@ This page lists tools that do that check for you. 🛠️
 ## 🚀 Quick Start
 
 ### 🌐 Option 1: Web checker
-1. Open the [web checker](https://birdproxies.com/en/tools/earnapp-proxy-checker)
+1. Open the [![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=16)](https://birdproxies.com/en/tools/earnapp-proxy-checker) [web checker](https://birdproxies.com/en/tools/earnapp-proxy-checker)
 2. Paste one **IP address** per line (e.g. `1.2.3.4`)
 3. Read the results and keep only the clean IPs
 
