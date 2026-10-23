@@ -3,7 +3,7 @@
 | ![](https://www.google.com/s2/favicons?domain=earnapp.com&sz=16) [EarnApp](https://t.co/k0w7jqLfxq) | ✔️ | ❌ | 10 | 1 | Paypal, Gift Card |
 | ![](https://www.google.com/s2/favicons?domain=packetstream.io&sz=16) [PacketStream](https://t.co/FtklOxS7QN) | ✔️ | ❌ | No limit | 1 | Paypal |
 | ![](https://www.google.com/s2/favicons?domain=honeygain.com&sz=16) [Honeygain](https://t.co/Xo1FwoUJx1) | ✔️ | ❌ | 10 | 1 | Crypto, Paypal |
-| ![](https://www.google.com/s2/favicons?domain=iproyal.com&sz=16) [IPRoyal](https://t.co/7hZUclQbCd) | ✔️ | ❌ | No limit | 1 | Crypto, Paypal |
+| ![](https://www.google.com/s2/favicons?domain=pawns.app&sz=16) [Pawns App](https://t.co/7hZUclQbCd) | ✔️ | ❌ | No limit | 1 | Crypto, Paypal |
 | ![](https://www.google.com/s2/favicons?domain=ebesucher.com&sz=16) [Ebesucher](https://www.ebesucher.com/?ref=engageub) | ✔️ | ❌ | No limit | 1 | Paypal |
 | ![](https://www.google.com/s2/favicons?domain=trees.app&sz=16) [Trees App](https://t.co/seM26M5ZuM) (Use code `NQLFCITG` to get $2 bonus) | ✔️ | ❌ | No limit | 1 | Paypal |
 | ![](https://www.google.com/s2/favicons?domain=getgrass.io&sz=16) [Grass](https://t.co/hpl30lW4cP) | ✔️ | ❌ | No limit | 1 | Crypto |
