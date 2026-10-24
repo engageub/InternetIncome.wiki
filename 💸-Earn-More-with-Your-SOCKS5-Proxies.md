@@ -18,12 +18,14 @@ Sign up here: [Passive App](https://passiveapp.com/i/KWc0pl)
 
 #### How to set up with InternetIncome:
 a. Download **InternetIncome** [test branch](https://github.com/engageub/InternetIncome/tree/test) in a **separate folder**  
-b. Set **`USE_DIRECT_CONNECTION`** to **`true`**  
-c. Add your proxies to the `proxies.txt` file  
+b. Open `properties.conf` file.  
+c. Set **`USE_DIRECT_CONNECTION`** to **`true`**  
+d. Uncomment and set **`MAX_MEMORY`** to **`3000m`** near the end of the file for 100 proxies. Adjust this value proportionally based on the number of proxies and the available RAM. Ensure appropriate memory and CPU limits are configured; otherwise, your VPS may run out of resources and become unreachable until you restart it.  
+e. Add your proxies to the `proxies.txt` file  
 
 ⚠️ **Important**:  
 **Do NOT** set `USE_PROXIES` to `true` — this will create unnecessary proxy containers.
 
-e. Set your **`UR_AUTH_TOKEN`** and turn **`UR_NETWORK_PROXY_MODE`** → `true`  
+f. Set your **`UR_AUTH_TOKEN`** and turn **`UR_NETWORK_PROXY_MODE`** → `true`  
 
-f. Start the InternetIncome script and verify your proxies appear in the dashboards ✅
+g. Start the InternetIncome script and verify your proxies appear in the dashboards ✅
