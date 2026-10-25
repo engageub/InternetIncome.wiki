@@ -27,7 +27,6 @@ Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$
 | Name/Link | Residential/ISP | Datacenter | Static Residential Price/Month | Static DataCenter Price/Month |
 |:--|:--:|:--:|:--:|:--:|
 | ![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=16) [BirdProxies](https://birdproxies.com/@internetincome) | ✔️ | ❌ | $ 1.51 | ❌ |
-| ![](https://www.google.com/s2/favicons?domain=proxiware.com&sz=16) [Proxiware](https://t.co/MBW7AlhT1Z) (UDP Support) | ✔️ | ✔️ | $ 1 | $ 0.6 |
 | ![](https://www.google.com/s2/favicons?domain=ashburnproxies.com&sz=16) [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome) (UDP Support) | ✔️ | ❌ | $ 1.5 | ❌ |
 | ![](https://www.google.com/s2/favicons?domain=iproyal.com&sz=16) [IPRoyal](https://t.co/ivkOMQitjP) | ✔️ | ✔️ | $ 2.7 | $ 1.39 |
 | ![](https://www.google.com/s2/favicons?domain=proxy-seller.com&sz=16) [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ) | ✔️ | ✔️ | $ 3 | $ 2.25 |
