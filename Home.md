@@ -51,4 +51,6 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 12. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
+13. 🔑 **[Enrollment Key for IdlePay](https://github.com/engageub/InternetIncome/wiki/Enrollment-Key-for-IdlePay)**
+
 Happy earning! 🚀💸
