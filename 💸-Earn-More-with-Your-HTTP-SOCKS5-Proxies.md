@@ -15,7 +15,7 @@ Sign up here: [Passive App](https://passiveapp.com/i/KWc0pl)
 
 ### 4. **URnetwork + IdlePay** ⚡
 - Sign up for **URnetwork**: [URnetwork](https://ur.io/c?bonus=YSC0T7) *(Use bonus code **YSC0T7** in settings for extra rewards)*
-- Sign up for **IdlePay**: [Idlepay](https://idlepay.io/?ref=73396229)
+- Sign up for **IdlePay**: [Idlepay](https://idlepay.io/?ref=73396229) _(Supports HTTP Proxies)_
 
 #### How to set up with InternetIncome:
 a. Download **InternetIncome** [test branch](https://github.com/engageub/InternetIncome/tree/test) in a **separate folder**  
