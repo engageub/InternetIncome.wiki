@@ -1,4 +1,4 @@
-🚀 **Got 100+ SOCKS5 Proxies?**  
+🚀 **Got 100+ HTTP/SOCKS5 Proxies?**  
 Turn them into **extra passive income** by adding them to these apps!
 
 ### 1. **Bytelixir** 🔥
