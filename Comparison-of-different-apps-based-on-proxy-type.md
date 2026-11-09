@@ -7,7 +7,8 @@
 | ![](https://www.google.com/s2/favicons?domain=ebesucher.com&sz=16) [Ebesucher](https://www.ebesucher.com/?ref=engageub) | ✔️ | ❌ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=paypal.com&sz=16) Paypal |
 | ![](https://www.google.com/s2/favicons?domain=trees.app&sz=16) [Trees App](https://t.co/seM26M5ZuM) (Use code `NQLFCITG` to get $2 bonus) | ✔️ | ❌ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=paypal.com&sz=16) Paypal |
 | ![](https://www.google.com/s2/favicons?domain=getgrass.io&sz=16) [Grass](https://t.co/hpl30lW4cP) | ✔️ | ❌ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=bitcoin.org&sz=16) Crypto |
-| ![](https://www.google.com/s2/favicons?domain=wipter.com&sz=16) [Wipter](https://wipter.com/register?via=CE5979A505) | ✔️ | ❌ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=bitcoin.org&sz=16) Crypto |
+| ![](https://www.google.com/s2/favicons?domain=idlepay.io&sz=16) [IdlePay](https://idlepay.io/?ref=73396229)  | :heavy_check_mark:	  | :heavy_check_mark: | No limit|1| ![](https://www.google.com/s2/favicons?domain=bitcoin.org&sz=16) Crypto |
+| ![](https://www.google.com/s2/favicons?domain=wipter.com&sz=16) [Wipter](https://wipter.com/register?via=CE5979A505) | ✔️ | ✔️ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=bitcoin.org&sz=16) Crypto |
 | ![](https://www.google.com/s2/favicons?domain=uprock.com&sz=16) [Uprock](https://t.co/xwUf7kY9U0) | ✔️ | ❌ | No limit | 1 | ![](https://www.google.com/s2/favicons?domain=bitcoin.org&sz=16) Crypto |
 | ![](https://www.google.com/s2/favicons?domain=nodepay.ai&sz=16) [Nodepay](https://app.nodepay.ai/register?ref=jQKVeB8MZjYfTcq) | ✔️ | ❌ | 3 | 1 | 🏆 Rewards |
 | ![](https://www.google.com/s2/favicons?domain=gradient.network&sz=16) [Gradient Network](https://app.gradient.network/signup?code=OKM7KM) | ✔️ | ❌ | No limit | 1 | 🏆 Rewards |
