@@ -73,8 +73,11 @@ If the issue is related to DNS queries and you are using proxies, then please us
 It is crucial to understand that the Mysterium node operates differently from other applications, as it necessitates the enabling of UDP (User Datagram Protocol). This protocol is essential for the proper functioning of the Mysterium node. In the case of utilizing SOCKS5 proxies, it is imperative to confirm with your provider whether UDP is enabled for your specific SOCKS5 proxy. When utilizing a direct internet connection, it is imperative to ensure that your firewall is configured to allow UDP traffic. 
 
 ### 🤔 Why is the Mysterium node showing "Monitoring failed"❓
-The most likely reason is that you can only run one node per public IP address. When you try running multiple nodes on the same IP, only one gets accepted by the network while the others show as offline or monitoring failed.
-"Monitoring failed" status indicates network connection issues with your nodes. This could be related to NAT configuration, DNS issues, or firewall problems. To run multiple nodes successfully, each one needs its own unique public IP - either through separate routers with different IPs, different locations, or cloud providers.
+The most likely reason is that you can only run one node per public IP address. When you try running multiple nodes using the same public IP, only one may be accepted by the Mysterium network, while the others may show as offline or **Monitoring Failed**.
+However, **even if a node displays "Monitoring Failed", it may still be operating and generating earnings, provided its IP address is accepted by the Mysterium network.** Therefore, this status does not necessarily mean that the node has stopped working or earning.
+The "Monitoring Failed" status can also indicate network connectivity issues with your nodes. These could be related to NAT configuration, DNS issues, firewall restrictions, or proxy compatibility.
+To run multiple nodes successfully, each node should have its own unique public IP address. This can be achieved through separate routers with different public IPs, different locations, or cloud providers.
+If you are using proxies, ensure that each node uses a separate public IP and that the proxy supports the required network protocols.
 
 ### 🤔 Where is Mysterium data stored❓
 The data of your Mysterium keys is stored in the designated `mysterium-data` folder, located in the same directory as the script. It is crucial to note that the script does not remove or delete this folder, as it contains your private keys. Losing these keys would necessitate the payment for a new Mysterium node.
