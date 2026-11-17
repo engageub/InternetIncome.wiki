@@ -44,13 +44,15 @@ You've arrived at the **official wiki** of [InternetIncome](https://github.com/e
 
 9. 🌐 **[DNS Leak Test: Example and How to Read It](https://github.com/engageub/InternetIncome/wiki/DNS-Leak-Test:-Example-and-How-to-Read-It)**
 
-10. 🔍 **[Check if your proxies are suitable before using them
+10. 🌐 **[Separate DNS for different providers](https://github.com/engageub/InternetIncome/wiki/Separate-DNS-for-different-providers)**
+
+11. 🔍 **[Check if your proxies are suitable before using them
 ](https://github.com/engageub/InternetIncome/wiki/%F0%9F%94%8D-Check-if-your-proxies-are-suitable-before-using-them)**
 
-11. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
+12. ⚡ **[Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)**  
 
-12. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
+13. 🆔 **[CID for Packetstream app](https://github.com/engageub/InternetIncome/wiki/CID-for-packetstream)**  
 
-13. 🔑 **[Enrollment Key for IdlePay](https://github.com/engageub/InternetIncome/wiki/Enrollment-Key-for-IdlePay)**
+14. 🔑 **[Enrollment Key for IdlePay](https://github.com/engageub/InternetIncome/wiki/Enrollment-Key-for-IdlePay)**
 
 Happy earning! 🚀💸
