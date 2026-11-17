@@ -71,9 +71,16 @@ For DNS to work, one of these must be true:
 
 Also note:
 
+- 💾 **Higher RAM usage.** The current code creates **two separate DNSCrypt instances** per tun container, one for Google and one for Cloudflare, so RAM consumption is **doubled** compared with a single instance. Because the instances are created per provider, memory use also **grows with the number of different proxy providers** you run.
 - 🚫 If `USE_DOCKER_EMBEDDED_DNS=true`, the generated `resolv.conf` is not mounted into app containers, so the automatic pick-up above does not apply.
 - 🚫 Only the **proxy mode** tun containers (tun2socks and hev-socks5) use this setting. VPN mode, multi-IP mode, direct connection, `USE_TUN2PROXY=true` and `USE_SOCKS5_DNS=true` are not affected.
 - 📦 URnetwork proxy mode and EarnFM Fleetshare keep their own single instance on `127.0.0.1:53`.
+
+---
+
+## 🔧 Possible improvement
+
+The extra memory can be reduced if logic is implemented in the code to **identify the DNS address via code** (for example, inspecting the destination resolver IP of each query) and route it to the right upstream provider from a **single shared DNSCrypt instance**. That would avoid starting one instance per provider, so RAM use would stay roughly constant however many proxy providers are configured.
 
 ---
 
