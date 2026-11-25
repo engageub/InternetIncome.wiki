@@ -54,7 +54,7 @@ Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$
 | ![](https://www.google.com/s2/favicons?domain=vultr.com&sz=16) [Vultr](https://www.vultr.com/?ref=9486819) | $100 Free credit |
 | ![](https://www.google.com/s2/favicons?domain=linode.com&sz=16) [Linode](https://www.linode.com/lp/free-credit-100/) | $100 Free credit |
 | ![](https://www.google.com/s2/favicons?domain=kamatera.com&sz=16) [Kamatera](https://go.cloudwm.com/visit/?bta=36299&brand=kamatera) | $100 Free credit for 30 days |
-| ![](https://www.google.com/s2/favicons?domain=iximiuz.com&sz=16) [Iximiuz](https://labs.iximiuz.com/playgrounds/docker) | Free docker host with limitations |
+| ![](https://www.google.com/s2/favicons?domain=iximiuz.com&sz=16) [Iximiuz](https://labs.iximiuz.com/signup?referral=6b072266a61f3103c04c9ecf) | Free docker host with limitations |
 | ![](https://www.google.com/s2/favicons?domain=gthost.com&sz=16) [GtHost](https://cp.gthost.com/en/join/3fd5bc52c886e2141c4bd52026c1f43a) | 10 Gbps Network Servers |
 | ![](https://www.google.com/s2/favicons?domain=zap-hosting.com&sz=16) [ZapHosting](https://zap-hosting.com/a/6d412781499087c79c66c7dc78f10077fbf43a0d) | Life Time VPS (CouponCode: `engageub-a-1273`) |
 | 🌐[C-Servers](https://web.c-servers.co.uk/r/35) | Yearly plans at ~$10 |
