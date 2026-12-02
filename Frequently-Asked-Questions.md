@@ -101,6 +101,7 @@ ssh -R 80:127.0.0.1:2000 nokey@localhost.run
 ```
 ssh -p 443 -R0:127.0.0.1:2000 free.pinggy.io
 ```
+`Enter "yes" to continue connecting. Enter blank password if prompted.`
 
 In the above command, 2000 represents the port number of your localhost or 127.0.0.1. For each browser instance, there is a separate port number. Please change the port number accordingly. You will receive a URL after running the above command which can be accessed globally. 
 
