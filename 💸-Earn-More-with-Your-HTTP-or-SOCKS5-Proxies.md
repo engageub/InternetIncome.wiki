@@ -5,15 +5,19 @@ Turn them into **extra passive income** by adding them to these apps!
 Sign up here: [Bytelixir](https://t.co/MNaVYiALR5)  
 ✅ Login + Complete KYC to activate **Proxy Mode**
 
-### 2. **Peer2Profit** 💰
+### 2. **NetYield** 💰
+Sign up here: [NetYield](https://netyield.io/register?ref=GVIZRXW)  
+✅ Login and add your proxies directly
+
+### 3. **Peer2Profit** 💰
 Sign up here: [Peer2Profit](https://t.me/peer2profit_app_bot?start=163956712261b9cf129932a)  
 ✅ Login to Telegram and add your proxies directly
 
-### 3. **Passive Income App** 📲
+### 4. **Passive Income App** 📲
 Sign up here: [Passive App](https://passiveapp.com/i/KWc0pl)  
 📖 **Instructions**: Check this guide → [Adding Proxies to Passive App](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)
 
-### 4. **URnetwork + IdlePay** ⚡
+### 5. **URnetwork + IdlePay** ⚡
 - Sign up for **URnetwork**: [URnetwork](https://ur.io/c?bonus=YSC0T7) *(Use bonus code **YSC0T7** in settings for extra rewards)*
 - Sign up for **IdlePay**: [Idlepay](https://idlepay.io/?ref=73396229) _(Supports HTTP/SOCKS5 Proxies)_
 
