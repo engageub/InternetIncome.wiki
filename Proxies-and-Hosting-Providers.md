@@ -1,6 +1,6 @@
 # List of Providers
 
-**Note:** ![](https://www.google.com/s2/favicons?domain=bytelixir.com&sz=16) [Bytelixir](https://t.co/MNaVYiALR5), ![](https://www.google.com/s2/favicons?domain=passiveapp.com&sz=16) [PassiveApp](https://passiveapp.com/i/KWc0pl) ([Refer here to add proxies](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)) and ![](https://www.google.com/s2/favicons?domain=t.me&sz=16) [Peer2Profit](https://t.me/peer2profit_app_bot?start=163956712261b9cf129932a) support proxies in dashboard. You can add your proxies directly in website dashboard instead of running applications.
+**Note:** ![](https://www.google.com/s2/favicons?domain=netyield.io.io&sz=16) [NetYield](https://netyield.io/register?ref=GVIZRXW) , ![](https://www.google.com/s2/favicons?domain=bytelixir.com&sz=16) [Bytelixir](https://t.co/MNaVYiALR5), ![](https://www.google.com/s2/favicons?domain=passiveapp.com&sz=16) [PassiveApp](https://passiveapp.com/i/KWc0pl) ([Refer here to add proxies](https://github.com/engageub/InternetIncome/wiki/Adding-Proxies-to-Passive-App-Dashboard)) and ![](https://www.google.com/s2/favicons?domain=t.me&sz=16) [Peer2Profit](https://t.me/peer2profit_app_bot?start=163956712261b9cf129932a) support proxies in dashboard. You can add your proxies directly in website dashboard instead of running applications.
 
 Sign up using the links below to get discounted prices or offers. Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
