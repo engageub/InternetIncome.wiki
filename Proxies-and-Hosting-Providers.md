@@ -29,10 +29,10 @@ Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$
 | ![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=16) [BirdProxies](https://birdproxies.com/@internetincome) | ✔️ | ❌ | $ 1.51 | ❌ |
 | ![](https://www.google.com/s2/favicons?domain=idlepay.io&sz=16) [IdlePay](https://idlepay.io/?ref=73396229) | ✔️ | ✔️ | $ 0.5 | $0.25 |
 | ![](https://www.google.com/s2/favicons?domain=ashburnproxies.com&sz=16) [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome) (UDP Support) | ✔️ | ❌ | $ 1.5 | ❌ |
+| ![](https://www.google.com/s2/favicons?domain=geonix.com&sz=16) [Geonix](https://geonix.com/?partner_link=KYf46DzjGc) | ✔️ | ✔️ | $ 2.50 | $ 1.80 |
 | ![](https://www.google.com/s2/favicons?domain=iproyal.com&sz=16) [IPRoyal](https://t.co/ivkOMQitjP) | ✔️ | ✔️ | $ 2.7 | $ 1.39 |
 | ![](https://www.google.com/s2/favicons?domain=proxy-seller.com&sz=16) [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ) | ✔️ | ✔️ | $ 3 | $ 2.25 |
 | 🌐[Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X) | ✔️ | ✔️ | $ 3.49 | $ 1.99 |
-| ![](https://www.google.com/s2/favicons?domain=geonix.com&sz=16) [Geonix](https://geonix.com/?partner_link=KYf46DzjGc) | ✔️ | ✔️ | $ 2.50 | $ 1.80 |
 | ![](https://www.google.com/s2/favicons?domain=privateproxy.me&sz=16) [Private Proxy](https://app.privateproxy.me/from/40886) | ✔️ | ✔️ | $ 5 | $ 3 |
 | ![](https://www.google.com/s2/favicons?domain=rayobyte.com&sz=16) [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https%3A%2F%2Frayobyte.com) | ✔️ | ✔️ | $5 | $ 2.5 |
 | ![](https://www.google.com/s2/favicons?domain=proxy-ipv4.com&sz=16) [Proxy IPV4](https://proxy-ipv4.com/) | ✔️ | ✔️ | $ 2.3 | $ 1.5 |
