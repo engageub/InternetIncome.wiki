@@ -29,5 +29,5 @@ c. Set either  **`USE_DIRECT_CONNECTION`** or **`USE_PROXIES`** to **`true`**
 d. Add your proxies to the `proxies.txt` file  
 e. Set your **`UR_AUTH_TOKEN`** and turn **`UR_NETWORK_PROXY_MODE`** → `true`  
 f. Set your **`IDLEPAY_KEY`** and turn **`IDLEPAY_PROXY_MODE`** → `true`  
-g. Set your **`PROXYBASEXYZ_MNEMONIC`** and turn **`PROXYBASEXYZ_PROXY_MODE`** → `true`   
-h. Start the InternetIncome script and verify your proxies appear in the dashboards ✅
+g. Set your **`PROXYBASEXYZ_MNEMONIC`** and turn **`PROXYBASEXYZ_PROXY_MODE`** → `true`  
+h. Start the InternetIncome script and verify your proxies appear in the dashboards ✅  
