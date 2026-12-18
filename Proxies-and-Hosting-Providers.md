@@ -38,7 +38,7 @@ Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$
 | ![](https://www.google.com/s2/favicons?domain=proxy-ipv4.com&sz=16) [Proxy IPV4](https://proxy-ipv4.com/) | ✔️ | ✔️ | $ 2.3 | $ 1.5 |
 | ![](https://www.google.com/s2/favicons?domain=proxysocks5.com&sz=16) [Proxy Socks5](https://proxysocks5.com/) (UDP/VPN Support) | ✔️ | ✔️ | $ 4 | $ 2 |
 | ![](https://www.google.com/s2/favicons?domain=proxyscrape.com&sz=16) [ProxyScrape](https://t.co/ZE2OC5iHau) | ❌ | ✔️ | ❌ | $ 1.9 |
-| ![](https://www.google.com/s2/favicons?domain=proxyelite.info&sz=16) [Proxy Elite](https://proxyelite.info/) (UDP Support) | ❌ | ✔️ | ❌ | $ 0.09 |
+| ![](https://www.google.com/s2/favicons?domain=proxyelite.info&sz=16) [Proxy Elite](https://proxyelite.info/account_new/?ref=JDRQ72XB) (UDP Support) | ❌ | ✔️ | ❌ | $ 0.09 |
 | ![](https://www.google.com/s2/favicons?domain=myprivateproxy.net&sz=16) [My Private Proxy](https://www.myprivateproxy.net/billing/aff.php?aff=3425) | ❌ | ✔️ | ❌ | $ 2.49 |
 
 - The prices mentioned above may change anytime.
