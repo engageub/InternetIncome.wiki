@@ -21,8 +21,6 @@
 | `USE_DNSCRYPT` | not `false` (DNSCrypt is the default) |
 | Connection mode | Proxies (`USE_PROXIES=true`) |
 
-> ⚠️ Hickory DNS is **not** supported yet. With `USE_DNSCRYPT=false` this setting has no effect.
-
 ---
 
 ## ⚙️ How to enable
