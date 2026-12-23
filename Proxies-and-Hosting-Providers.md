@@ -4,41 +4,24 @@
 
 Sign up using the links below to get discounted prices or offers. Use only static IPs for bandwidth sharing apps. Do not use Rotating Proxies.
 
-## ⭐ Recommended Provider (Featured)
-
-![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=32) **[BirdProxies](https://birdproxies.com/@internetincome)**
-
-
-<details>
-<summary>▶ Click here to watch the demo and purchase</summary>
-
-  https://github.com/user-attachments/assets/95ec3da9-a8ba-4498-aea5-93ca47365d43
-
-</details>
-
-Static residential/ISP proxies suited to bandwidth sharing apps, starting at **$1.51/month** per static residential IP.
-
-[**Get BirdProxies →**](https://birdproxies.com/@internetincome)
-
-*Featured placement. BirdProxies is also listed in the comparison table below.*
 
 ## Proxy Providers
 
 | Name/Link | Residential/ISP | Datacenter | Static Residential Price/Month | Static DataCenter Price/Month |
 |:--|:--:|:--:|:--:|:--:|
+| ![](https://www.google.com/s2/favicons?domain=idlepay.io&sz=16) [IdlePay](https://idlepay.io/?ref=73396229) | ✔️ | ✔️ | $ 0.5 | $ 0.25 |
+| ![](https://www.google.com/s2/favicons?domain=proxyelite.info&sz=16) [Proxy Elite](https://proxyelite.info/account_new/?ref=JDRQ72XB) (Concurrency limit) | ✔️ | ✔️ | ~$ 0.56 | ~$ 0.22 |
 | ![](https://www.google.com/s2/favicons?domain=birdproxies.com&sz=16) [BirdProxies](https://birdproxies.com/@internetincome) | ✔️ | ❌ | $ 1.51 | ❌ |
-| ![](https://www.google.com/s2/favicons?domain=idlepay.io&sz=16) [IdlePay](https://idlepay.io/?ref=73396229) | ✔️ | ✔️ | $ 0.5 | $0.25 |
 | ![](https://www.google.com/s2/favicons?domain=ashburnproxies.com&sz=16) [Ashburn Proxies](https://ashburnproxies.com/?via=internetincome) (UDP Support) | ✔️ | ❌ | $ 1.5 | ❌ |
 | ![](https://www.google.com/s2/favicons?domain=geonix.com&sz=16) [Geonix](https://geonix.com/?partner_link=KYf46DzjGc) (Use code `INTERNETINCOME` to get 10%-15% discount) | ✔️ | ✔️ | $ 2.50 | $ 1.80 |
 | ![](https://www.google.com/s2/favicons?domain=iproyal.com&sz=16) [IPRoyal](https://t.co/ivkOMQitjP) | ✔️ | ✔️ | $ 2.7 | $ 1.39 |
 | ![](https://www.google.com/s2/favicons?domain=proxy-seller.com&sz=16) [Proxy-Seller](https://proxy-seller.com/?partner=E2NIKYJB6EUYWZ) | ✔️ | ✔️ | $ 3 | $ 2.25 |
 | 🌐[Proxy Cheap](https://app.proxy-cheap.com/r/rfgd5X) | ✔️ | ✔️ | $ 3.49 | $ 1.99 |
 | ![](https://www.google.com/s2/favicons?domain=privateproxy.me&sz=16) [Private Proxy](https://app.privateproxy.me/from/40886) | ✔️ | ✔️ | $ 5 | $ 3 |
-| ![](https://www.google.com/s2/favicons?domain=rayobyte.com&sz=16) [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https%3A%2F%2Frayobyte.com) | ✔️ | ✔️ | $5 | $ 2.5 |
+| ![](https://www.google.com/s2/favicons?domain=rayobyte.com&sz=16) [Rayobyte](https://billing.rayobyte.com/hosting/aff.php?aff=2327&redirectTo=https%3A%2F%2Frayobyte.com) | ✔️ | ✔️ | $ 5 | $ 2.5 |
 | ![](https://www.google.com/s2/favicons?domain=proxy-ipv4.com&sz=16) [Proxy IPV4](https://proxy-ipv4.com/) | ✔️ | ✔️ | $ 2.3 | $ 1.5 |
 | ![](https://www.google.com/s2/favicons?domain=proxysocks5.com&sz=16) [Proxy Socks5](https://proxysocks5.com/) (UDP/VPN Support) | ✔️ | ✔️ | $ 4 | $ 2 |
 | ![](https://www.google.com/s2/favicons?domain=proxyscrape.com&sz=16) [ProxyScrape](https://t.co/ZE2OC5iHau) | ❌ | ✔️ | ❌ | $ 1.9 |
-| ![](https://www.google.com/s2/favicons?domain=proxyelite.info&sz=16) [Proxy Elite](https://proxyelite.info/account_new/?ref=JDRQ72XB) (UDP Support) | ❌ | ✔️ | ❌ | $ 0.09 |
 | ![](https://www.google.com/s2/favicons?domain=myprivateproxy.net&sz=16) [My Private Proxy](https://www.myprivateproxy.net/billing/aff.php?aff=3425) | ❌ | ✔️ | ❌ | $ 2.49 |
 
 - The prices mentioned above may change anytime.
