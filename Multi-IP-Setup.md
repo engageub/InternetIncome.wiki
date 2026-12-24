@@ -21,7 +21,6 @@ To ensure that your iptables rules persist after a system reboot, install and en
 sudo apt-get update
 sudo apt-get install -y iptables-persistent
 sudo netfilter-persistent save
-sudo netfilter-persistent reload
 ```
 Note:
 
