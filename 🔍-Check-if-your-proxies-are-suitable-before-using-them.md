@@ -35,6 +35,8 @@ This page lists tools that do that check for you. 🛠️
 2. Paste one **IP address** per line (e.g. `1.2.3.4`)
 3. Read the results and keep only the clean IPs
 
+[Click here to sign up for BirdProxies](https://birdproxies.com/@internetincome)
+
 <details>
 <summary>▶ Click here to watch the demo and purchase</summary>
 
