@@ -23,11 +23,11 @@ Sign up here: [Passive App](https://passiveapp.com/i/KWc0pl)
 - Sign up for **ProxybaseXYZ**: [ProxybaseXYZ](https://proxybase.xyz/console?ref=internet_income) _(Supports SOCKS5 Proxies)_
 
 #### How to set up with InternetIncome:
-a. Download **InternetIncome** [test branch](https://github.com/engageub/InternetIncome/tree/test) in a **separate folder**  
-b. Open `properties.conf` file.  
-c. Set either  **`USE_DIRECT_CONNECTION`** or **`USE_PROXIES`** to **`true`**    
-d. Add your proxies to the `proxies.txt` file  
-e. Set your **`UR_AUTH_TOKEN`** and turn **`UR_NETWORK_PROXY_MODE`** → `true`  
-f. Set your **`IDLEPAY_KEY`** and turn **`IDLEPAY_PROXY_MODE`** → `true`  
-g. Set your **`PROXYBASEXYZ_MNEMONIC`** and turn **`PROXYBASEXYZ_PROXY_MODE`** → `true`  
-h. Start the InternetIncome script and verify your proxies appear in the dashboards ✅  
+<samp>a.</samp> Download **InternetIncome** [test branch](https://github.com/engageub/InternetIncome/tree/test) into a **separate folder**.  
+<samp>b.</samp> Open the `properties.conf` file.  
+<samp>c.</samp> Set either **`USE_DIRECT_CONNECTION`** or **`USE_PROXIES`** to **`true`**.  
+<samp>d.</samp> Add your proxies to the `proxies.txt` file.  
+<samp>e.</samp> Set your **`UR_AUTH_TOKEN`** and enable **`UR_NETWORK_PROXY_MODE`** by setting it to `true`.  
+<samp>f.</samp> Set your **`IDLEPAY_KEY`** and enable **`IDLEPAY_PROXY_MODE`** by setting it to `true`.  
+<samp>g.</samp> Set your **`PROXYBASEXYZ_MNEMONIC`** and enable **`PROXYBASEXYZ_PROXY_MODE`** by setting it to `true`.  
+<samp>h.</samp> Start the InternetIncome script and verify that your proxies appear in the respective dashboards. ✅  
