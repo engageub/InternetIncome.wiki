@@ -103,7 +103,7 @@ Only the engines your proxy list needs are copied from their Docker images.
  
 ## 🔍 How it works
  
-<img width="1360" height="1120" alt="Private IP routing to hev-socks5-tunnel and tun2socks" src="https://github.com/user-attachments/assets/a500a883-7e1b-4db1-af82-a3632b6cda32" />
+<img width="600" alt="Private IP routing to hev-socks5-tunnel and tun2socks" src="https://github.com/user-attachments/assets/a500a883-7e1b-4db1-af82-a3632b6cda32" />
 
 On every container start, `router.sh`:
  
